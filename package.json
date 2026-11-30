@@ -17,16 +17,16 @@
     "site:preview": "astro preview --port 4392"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
-    "html-validate": "11.21.1",
-    "wrangler": "4.165.0"
+    "html-validate": "11.23.0",
+    "wrangler": "4.168.0"
   },
   "dependencies": {
     "@astrojs/react": "7.1.9",
     "@fontsource-variable/nunito": "5.3.0",
     "@tailwindcss/vite": "4.3.5",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "astro": "7.4.13",
     "motion": "14.14.0",
