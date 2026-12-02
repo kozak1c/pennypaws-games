@@ -116,6 +116,10 @@
       --cols: 2;
       max-width: 46rem;
     }
+
+    .rail--one {
+      --cols: 1;
+    }
   }
 
 
