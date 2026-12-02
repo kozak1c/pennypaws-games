@@ -4,9 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import GameShots from '../../components/GameShots.astro';
 import GameCard from '../../components/GameCard.astro';
-import { bopPlayed, soonGames } from '../../data/games';
+import { bopPlayed, othersHeading, soonGames } from '../../data/games';
 import Shape from '../../components/Shape.astro';
-import { book, printable, squishyBop as game } from '../../data/catalog';
+import { book, printable, squishyBop as game, stageChip } from '../../data/catalog';
 
 const pages = printable('squishy-coloring');
 const paperback = book('squishy-coloring');
@@ -37,7 +37,7 @@ const paperback = book('squishy-coloring');
             <Image class="w-[5.25rem] rounded-[22%] shadow-[0_0.5rem_1rem_rgb(15_20_51/0.35)]" src={game.icon.src} alt="" width={192} loading="eager" />
             <div class="grid justify-items-start gap-1.5">
               <h1 class="text-[clamp(2.25rem,1.5rem+3vw,3.5rem)]" id="h-game">{game.name}</h1>
-              <span class="chip chip--navy">{game.status}</span>
+              <span class={stageChip(game.stage)}>{game.status}</span>
             </div>
           </div>
           <p class="tray__line">{game.pitch}</p>
@@ -48,9 +48,11 @@ const paperback = book('squishy-coloring');
             <li class="chip">Ads never interrupt a game</li>
           </ul>
           <p class="tray__line">Made for kids and the grown-ups who play with them.</p>
-          <p class="tray__line">
-            It is in testing on Android now. This page gets its Google Play button when the game is out.
-          </p>
+          {game.play ? (
+            <a class="candy candy--white" href={game.play.href}>{game.play.label}</a>
+          ) : (
+            <p class="tray__line">It is in testing on Android now. This page gets its Google Play button when the game is out.</p>
+          )}
         </div>
       </div>
     </section>
@@ -75,7 +77,7 @@ const paperback = book('squishy-coloring');
     <section class="tray tray--paper" aria-labelledby="h-grown">
       <h2 class="tray__title" id="h-grown"><Shape name="star" />For grown-ups</h2>
       <dl class="facts">
-        {game.grownUps.filter((fact) => fact.term !== 'Joining the test').map((fact) => (
+        {game.grownUps.map((fact) => (
           <div>
             <dt>{fact.term}</dt>
             <dd>{fact.text}</dd>
@@ -94,7 +96,7 @@ const paperback = book('squishy-coloring');
     </section>
 
     <section class="tray" aria-labelledby="h-soon">
-      <h2 class="tray__title" id="h-soon">Coming soon</h2>
+      <h2 class="tray__title" id="h-soon">{othersHeading}</h2>
       <div class="rail rail--two">
         {soonGames.map((soon) => <GameCard game={soon} />)}
       </div>

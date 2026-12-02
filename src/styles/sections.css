@@ -116,6 +116,10 @@
       --cols: 2;
       max-width: 46rem;
     }
+
+    .rail--one {
+      --cols: 1;
+    }
   }
 
 
@@ -260,6 +264,12 @@
   .chip--navy {
     background: var(--color-navy);
     color: #fff;
+  }
+
+  /* Early Access: still growing, so it reads apart from the navy "Out now". */
+  .chip--early {
+    background: var(--color-sun);
+    color: var(--color-navy);
   }
 
   /* Game screenshots in phone frames. On phones and tablets a gallery stage: one phone at a time
@@ -435,6 +445,7 @@
   /* The gallery's row of small pictures: all of them fit, the one showing is lifted and ringed. */
   .gallery__thumbs {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: clamp(0.25rem, 1.6vw, 0.5rem);
     margin-top: 1rem;
@@ -446,7 +457,7 @@
 
   .gallery__thumb {
     position: relative;
-    flex: 0 1 2.375rem;
+    flex: 0 0 2.75rem;
     min-width: 0;
     padding: 0.375rem 0;
     margin-block: -0.375rem;

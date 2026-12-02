@@ -1,11 +1,13 @@
 ---
-// The page for a game that is not out yet. It says "Coming soon" where a store button will go.
+// The page for each game but Squishy Bop!: a Google Play button once its store page is public (Early
+// Access), and only the "Coming soon" chip before that.
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
 import GameShots from '../../components/GameShots.astro';
 import Shape from '../../components/Shape.astro';
 import { allGames, soonGames, type SoonGame } from '../../data/games';
+import { stageChip } from '../../data/catalog';
 
 export function getStaticPaths() {
   return soonGames.map((game) => ({ params: { game: game.id }, props: { game } }));
@@ -40,12 +42,13 @@ const others = allGames.filter((g) => g.id !== game.id);
             <div class="grid justify-items-start gap-1.5">
               <h1 class="text-[clamp(2.25rem,1.5rem+3vw,3.5rem)]" id="h-game">{game.name}</h1>
               <span class="flex flex-wrap gap-2">
-                <span class="chip chip--navy">{game.status}</span>
+                <span class={stageChip(game.stage)}>{game.status}</span>
                 {game.forWhom && <span class="chip">{game.forWhom}</span>}
               </span>
             </div>
           </div>
           <p class="tray__line">{game.tagline}</p>
+          {game.play && <a class="candy candy--white" href={game.play.href}>{game.play.label}</a>}
         </div>
       </div>
     </section>

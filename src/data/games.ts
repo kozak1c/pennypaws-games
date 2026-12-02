@@ -1,12 +1,27 @@
-// Every game the site names, in the order it lists them. Squishy Bop! has its own fuller page; the games
-// that are not out yet share one page layout and say "Coming soon" in place of a store button.
+// Every game the site names, in the order it lists them. Squishy Bop! has its own fuller page; the other
+// games share one page layout, with a Google Play button once their store page is public (Early Access)
+// and "Coming soon" before that.
 //
 // Which games are named, and each one's name, tagline and status, come from the feed
 // (src/data/feed.json): a game is here only while the feed names it. The words and art below are
 // the site's own. They never type a count: write {fact_name} and the feed's value is filled in,
 // and any number they do state must be among the game's facts (see catalog.ts).
 import type { ImageMetadata } from 'astro';
-import { agesWords, checkNumbers, feedGames, fill, saidOfGame, smart, squishyBop, statusWords, type Pic } from './catalog';
+import {
+  agesWords,
+  checkNumbers,
+  earlyAccessFact,
+  feedGames,
+  fill,
+  gameStage,
+  playButton,
+  saidOfGame,
+  smart,
+  squishyBop,
+  stageWords,
+  type GameStage,
+  type Pic,
+} from './catalog';
 
 const art = import.meta.glob<{ default: ImageMetadata }>('../assets/games/**/*.{webp,png}', { eager: true });
 const img = (path: string): ImageMetadata => {
@@ -36,6 +51,7 @@ export interface GameCard {
   id: string;
   name: string;
   tagline: string;
+  stage: GameStage;
   status: string;
   /** Who it is for, in a few words, where that is not young children. Shown on the game's card. */
   forWhom?: string;
@@ -54,6 +70,8 @@ export interface SoonGame extends GameCard {
   played: Played;
   /** The game's privacy policy on this site, from the feed. */
   privacy?: string;
+  /** The Google Play button, once the game's store page is public. */
+  play?: { href: string; label: string };
 }
 
 export const bopPlayed: Played = {
@@ -65,7 +83,7 @@ export const bopPlayed: Played = {
 };
 
 /** The site's words and art for a game on the shared page. Name, tagline and status are the feed's. */
-type GameWords = Omit<SoonGame, 'id' | 'name' | 'tagline' | 'status'>;
+type GameWords = Omit<SoonGame, 'id' | 'name' | 'tagline' | 'stage' | 'status' | 'play'>;
 
 // Keyed by the game's id in the feed, in the order the site lists them.
 const gameWords: Record<string, GameWords> = {
@@ -168,14 +186,19 @@ export const soonGames: SoonGame[] = Object.entries(gameWords).flatMap(([id, wor
   if (!game) return [];
   const { icon, feature, played, ...text } = words;
   checkNumbers(`Game "${id}"`, [text, played.label, played.caption, played.shots.map((s) => s.caption)], saidOfGame(game));
+  const stage = gameStage(game);
+  const filled = fill(`Game "${id}"`, words, game.facts);
   return [
     {
       id,
       name: smart(game.name),
       tagline: smart(game.tagline),
-      status: statusWords[game.status],
+      stage,
+      status: stageWords[stage],
       privacy: game.privacy ?? undefined,
-      ...fill(`Game "${id}"`, words, game.facts),
+      play: playButton(game),
+      ...filled,
+      grownUps: stage === 'early' ? [earlyAccessFact(smart(game.name)), ...filled.grownUps] : filled.grownUps,
       // Who it is for: the site's own words when it has them, else the game's ages from the feed.
       forWhom: words.forWhom ?? agesWords(game),
     },
@@ -187,6 +210,7 @@ export const allGames: GameCard[] = [
     id: squishyBop.id,
     name: squishyBop.name,
     tagline: squishyBop.tagline,
+    stage: squishyBop.stage,
     status: squishyBop.status,
     forWhom: squishyBop.forWhom,
     icon: squishyBop.icon,
@@ -200,3 +224,34 @@ const reserved = ['games', 'printables', 'books', 'grown-ups', 'play', 'go', '_a
 for (const game of allGames) {
   if (reserved.includes(game.id)) throw new Error(`Game id "${game.id}" is a reserved address`);
 }
+
+const list = (names: string[]) =>
+  names.length < 3 ? names.join(' and ') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+const named = (stage: GameStage) => allGames.filter((g) => g.stage === stage).map((g) => g.name);
+const said = (names: string[], what: string) =>
+  names.length ? `${list(names)} ${names.length > 1 ? 'are' : 'is'} ${what}` : '';
+
+/** Where every game stands, in one sentence built from the feed: "Squishy Bop! is out now, and ...". */
+export const gamesSummary = (() => {
+  const parts = [
+    said(named('out'), 'out now'),
+    said(named('early'), 'in Early Access'),
+    said(named('testing'), 'in testing'),
+    said(named('soon'), 'coming soon'),
+  ].filter(Boolean);
+  return `${parts.length > 1 ? `${parts.slice(0, -1).join(', ')}, and ${parts.at(-1)}` : parts[0]}.`;
+})();
+
+/** The heading over the games after Squishy Bop!: what they have in common, else "More games". */
+export const othersHeading = (() => {
+  const stages = new Set(soonGames.map((g) => g.stage));
+  if (stages.size !== 1) return 'More games';
+  return { early: 'In Early Access', soon: 'Coming soon', testing: 'In testing', out: 'Out now' }[[...stages][0]];
+})();
+
+/** The Games door's short line on the home page. */
+export const gamesDoorLine = (() => {
+  const out = named('out');
+  const more = soonGames.some((g) => g.stage === 'early') ? 'More in Early Access.' : soonGames.length ? 'More on the way.' : '';
+  return out.length ? `${said(out, 'out now')}. ${more}`.trim() : gamesSummary;
+})();
