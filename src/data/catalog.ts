@@ -115,6 +115,10 @@ export interface Printable {
   /** "A look inside": the printable's Etsy listing pictures from the feed, all but its cover. */
   gallery: Pic[];
   seasonal?: boolean;
+  /** The shop's collection, from the feed: the printables page groups by it. */
+  collection: string;
+  /** Printables the listing names as going with this one (a kit for its pieces), from the feed. */
+  related: string[];
   book?: string;
   pair?: { blank: Pic; colored: Pic; caption: string };
   made?: { pic: Pic; caption: string };
@@ -266,6 +270,18 @@ const printableWords: Record<string, PrintableWords> = {
     ],
     seasonal: true,
   },
+  // Products the site has only a card line for; the rest of their words are the listing's.
+  'squishy-birthday': { line: 'Name flags, toppers, invitations and paper squishies to make.' },
+  'squishy-birthday-invitation': { line: 'Their name in jelly letters, for the group chat or printed.' },
+  'squishy-birthday-banner': { line: 'Their name in big painted jelly letters, one flag per letter.' },
+  'squishy-birthday-toppers': { line: 'Their name and age on the cake, squishies on the cupcakes.' },
+  'slime-birthday': { line: 'Every piece in the slime they pick: glossy, glitter or fluffy.' },
+  'slime-birthday-invitation': { line: 'Drips in the slime they pick, with matching thank-you cards.' },
+  'slime-birthday-banner': { line: 'Their name on slime-dripping flags, in the slime they pick.' },
+  'slime-birthday-toppers': { line: 'A slime puddle cake topper and slime buddy cupcake toppers.' },
+  'glitter-dumpling-coloring': { line: '20 scenes to color, then three paper squishies to make.' },
+  'squishy-valentine': { line: '20 Valentine pages, each with a colored example.' },
+  'paper-squishy-valentine': { line: 'Classroom valentines kids can squeeze, with To and From backs.' },
 };
 
 type FeedPrintable = CollectionEntry<'printables'>['data'];
@@ -275,6 +291,15 @@ type FeedGame = CollectionEntry<'games'>['data'];
 const feedPrintables = (await getCollection('printables')).map((entry) => entry.data);
 const feedBooks = (await getCollection('books')).map((entry) => entry.data);
 export const feedGames = (await getCollection('games')).map((entry) => entry.data);
+
+/** The printables page's heading for each of the shop's collections, in the order it shows them; another
+ * collection keeps its own name and comes last. */
+export const collectionWords: Record<string, string> = {
+  'Events & Parties': 'Birthday parties',
+  'Kids & Coloring': 'Coloring and paper crafts',
+  'Holidays & Seasonal': 'Cozy color by number',
+  'Game Night': 'Family mystery games',
+};
 
 /** What a printable's listing says about it: the facts the site's words are checked against. */
 const said = (p: FeedPrintable) => [p.name, p.title, p.hook, p.description, p.features, p.faq, p.price];
@@ -297,6 +322,8 @@ export const printables: Printable[] = inOrder(feedPrintables, Object.keys(print
     facts: words.facts ?? [],
     gallery: p.images.filter((_, i) => i !== coverAt).map((image) => ({ src: feedImage(image), alt: smart(image.alt) })),
     seasonal: words.seasonal,
+    collection: p.collection,
+    related: p.related,
     book: p.book ?? undefined,
     pair,
     made,
@@ -409,6 +436,10 @@ export const stageWords: Record<GameStage, string> = {
   testing: 'In testing on Android',
   soon: 'Coming soon',
 };
+
+/** The chip that says where a game stands: Early Access looks different from out now, so a parent
+ * scanning the games can tell the finished one from the ones still growing. */
+export const stageChip = (stage: GameStage) => (stage === 'early' ? 'chip chip--early' : 'chip chip--navy');
 
 /** The store button a game's page shows: only once its Google Play page is public. */
 export const playButton = (g: FeedGame): { href: string; label: string } | undefined =>

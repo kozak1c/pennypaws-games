@@ -2,6 +2,7 @@
 // One game on a rail: its title art, its app icon, what it is in a line, and where it stands.
 import { Image } from 'astro:assets';
 import type { GameCard } from '../data/games';
+import { stageChip } from '../data/catalog';
 interface Props {
   game: GameCard;
   button?: string;
@@ -18,7 +19,7 @@ const { game, button = 'Take a look' } = Astro.props;
     <span class="card__name px-0">{game.name}</span>
   </span>
   <span class="card__chips flex flex-wrap gap-1.5 px-2 max-desk:px-0.5">
-    <span class="chip chip--navy text-[0.8125rem]">{game.status}</span>
+    <span class:list={[stageChip(game.stage), 'text-[0.8125rem]']}>{game.status}</span>
     {game.forWhom && <span class="chip text-[0.8125rem]">{game.forWhom}</span>}
   </span>
   <span class="card__line">{game.tagline}</span>

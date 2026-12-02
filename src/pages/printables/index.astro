@@ -1,10 +1,18 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { printables, stores } from '../../data/catalog';
+import { collectionWords, printables, stores } from '../../data/catalog';
 
 const everyday = printables.filter((p) => !p.seasonal);
 const season = printables.filter((p) => p.seasonal);
+// The everyday printables grouped by the shop's collection; each group keeps the site's own order.
+const order = Object.keys(collectionWords);
+const rank = (c: string) => (order.includes(c) ? order.indexOf(c) : order.length);
+const groups = [...new Set(everyday.map((p) => p.collection))].sort((a, b) => rank(a) - rank(b)).map((collection) => ({
+  collection,
+  title: collectionWords[collection] ?? collection,
+  rows: everyday.filter((p) => p.collection === collection),
+}));
 // Three across, or four when three would leave one card alone on the last row.
 const rail = (n: number) => (n % 3 === 1 ? 'rail' : 'rail rail--three');
 ---
@@ -35,11 +43,16 @@ const rail = (n: number) => (n % 3 === 1 ? 'rail' : 'rail rail--three');
         <h1 class="tray__title" id="h-printables">Printables</h1>
         <p class="tray__line">Coloring pages, paper crafts and mystery games. Buy once, print at home as often as you like.</p>
       </div>
-      <div class={rail(everyday.length)}>
-        {everyday.map((p) => (
-          <Card href={`/printables/${p.id}/`} name={p.name} line={p.line} price={p.price} cover={p.cover} kind="Print at home" button="See what’s inside" />
-        ))}
-      </div>
+      {groups.map((group, i) => (
+        <section class="grid gap-3" aria-labelledby={`h-group-${i}`}>
+          <h2 class="mt-2 text-[clamp(1.375rem,1.1rem+1.2vw,2rem)]" id={`h-group-${i}`}>{group.title}</h2>
+          <div class={rail(group.rows.length)}>
+            {group.rows.map((p) => (
+              <Card href={`/printables/${p.id}/`} name={p.name} line={p.line} price={p.price} cover={p.cover} kind="Print at home" button="See what’s inside" />
+            ))}
+          </div>
+        </section>
+      ))}
     </section>
 
 

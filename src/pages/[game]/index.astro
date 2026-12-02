@@ -7,6 +7,7 @@ import GameCard from '../../components/GameCard.astro';
 import GameShots from '../../components/GameShots.astro';
 import Shape from '../../components/Shape.astro';
 import { allGames, soonGames, type SoonGame } from '../../data/games';
+import { stageChip } from '../../data/catalog';
 
 export function getStaticPaths() {
   return soonGames.map((game) => ({ params: { game: game.id }, props: { game } }));
@@ -41,7 +42,7 @@ const others = allGames.filter((g) => g.id !== game.id);
             <div class="grid justify-items-start gap-1.5">
               <h1 class="text-[clamp(2.25rem,1.5rem+3vw,3.5rem)]" id="h-game">{game.name}</h1>
               <span class="flex flex-wrap gap-2">
-                <span class="chip chip--navy">{game.status}</span>
+                <span class={stageChip(game.stage)}>{game.status}</span>
                 {game.forWhom && <span class="chip">{game.forWhom}</span>}
               </span>
             </div>

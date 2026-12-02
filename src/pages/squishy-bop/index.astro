@@ -6,7 +6,7 @@ import GameShots from '../../components/GameShots.astro';
 import GameCard from '../../components/GameCard.astro';
 import { bopPlayed, othersHeading, soonGames } from '../../data/games';
 import Shape from '../../components/Shape.astro';
-import { book, printable, squishyBop as game } from '../../data/catalog';
+import { book, printable, squishyBop as game, stageChip } from '../../data/catalog';
 
 const pages = printable('squishy-coloring');
 const paperback = book('squishy-coloring');
@@ -37,7 +37,7 @@ const paperback = book('squishy-coloring');
             <Image class="w-[5.25rem] rounded-[22%] shadow-[0_0.5rem_1rem_rgb(15_20_51/0.35)]" src={game.icon.src} alt="" width={192} loading="eager" />
             <div class="grid justify-items-start gap-1.5">
               <h1 class="text-[clamp(2.25rem,1.5rem+3vw,3.5rem)]" id="h-game">{game.name}</h1>
-              <span class="chip chip--navy">{game.status}</span>
+              <span class={stageChip(game.stage)}>{game.status}</span>
             </div>
           </div>
           <p class="tray__line">{game.pitch}</p>

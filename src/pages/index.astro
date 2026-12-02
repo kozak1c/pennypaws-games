@@ -9,7 +9,7 @@ import GameCard from '../components/GameCard.astro';
 import Shape from '../components/Shape.astro';
 import Penny from '../components/Penny.tsx';
 import Door, { type Art } from '../components/Door.tsx';
-import { brand, books, printable, printables, squishyBop as game, stores, doorSheet } from '../data/catalog';
+import { brand, books, printable, printables, squishyBop as game, stageChip, stores, doorSheet } from '../data/catalog';
 import { bopPlayed, gamesDoorLine, othersHeading, soonGames } from '../data/games';
 import pennySheet from '../assets/brand/penny-highfive.webp?url';
 
@@ -162,7 +162,7 @@ const shelfRail = shelf.length % 3 === 1 ? 'rail' : 'rail rail--three';
             <Image class="w-[4.75rem] rounded-[22%] shadow-[0_0.5rem_1rem_rgb(15_20_51/0.35)]" src={game.icon.src} alt="" width={192} />
             <div class="grid justify-items-start gap-1.5">
               <h3 class="text-[clamp(1.75rem,1.3rem+1.8vw,2.5rem)]">{game.name}</h3>
-              <span class="chip chip--navy">{game.status}</span>
+              <span class={stageChip(game.stage)}>{game.status}</span>
             </div>
           </div>
           <p class="tray__line">{game.tagline}</p>
