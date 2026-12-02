@@ -5,7 +5,7 @@
       "id": "giggle-bomb",
       "name": "Giggle Bomb",
       "tagline": "Beat the little game, pass the bomb, and don't be holding it when it goes BOOM!",
-      "status": "coming-soon",
+      "status": "testing",
       "page": "/giggle-bomb/",
       "privacy": "/giggle-bomb/privacy/",
       "ages": "5+",
@@ -20,10 +20,11 @@
       "ads_personalized": false,
       "purchases": [
         {
-          "kind": "one-time"
+          "kind": "one-time",
+          "price_usd": "4.99"
         }
       ],
-      "play_url": null,
+      "play_url": "https://play.google.com/store/apps/details?id=com.pennypawsgames.gigglebomb",
       "tester_url": null,
       "facts": {
         "animal_count": 24,
@@ -76,7 +77,7 @@
       "id": "plush-hour",
       "name": "Plush Hour",
       "tagline": "Merge cozy plush toys, reopen Grandma's shop and find the memories she lost.",
-      "status": "coming-soon",
+      "status": "testing",
       "page": "/plush-hour/",
       "privacy": "/plush-hour/privacy/",
       "ages": "13+",
@@ -114,7 +115,7 @@
           "price_usd": "0.99"
         }
       ],
-      "play_url": null,
+      "play_url": "https://play.google.com/store/apps/details?id=com.pennypawsgames.plushhour",
       "tester_url": null,
       "facts": {
         "announcer_voices": 3,
@@ -141,7 +142,7 @@
       "id": "squishy-bop",
       "name": "Squishy Bop!",
       "tagline": "Drag squishy plush blocks, fill a row and watch them pop.",
-      "status": "testing",
+      "status": "live",
       "page": "/squishy-bop/",
       "privacy": "/squishy-bop/privacy/",
       "ages": "6+",
@@ -160,7 +161,7 @@
           "price_usd": "4.99"
         }
       ],
-      "play_url": null,
+      "play_url": "https://play.google.com/store/apps/details?id=com.pennypawsgames.squishybop",
       "tester_url": null,
       "facts": {
         "adventure_level_count": 60,
@@ -765,6 +766,116 @@
         }
       ],
       "related": [
+        "squishy-coloring"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
+      "id": "paper-squishy-valentine",
+      "name": "Paper Squishy Valentines",
+      "title": "Printable Classroom Paper Squishy Valentines & Flat Valentine Cards",
+      "hook": "Want non-candy classroom valentines kids actually get excited to open? Each valentine in this set is a mini paper squishy they can squeeze—printed in full color with a real Valentine pun on the front and a To:/From: panel on the matching back.",
+      "description": "Want non-candy classroom valentines kids actually get excited to open? Each valentine in this set is a mini paper squishy they can squeeze—printed in full color with a real Valentine pun on the front and a To:/From: panel on the matching back.\n\nShort on time for a whole class? The pack also includes 8 flat classroom valentine cards (4 per sheet, quick straight cuts, in both full color and color-your-own), plus 6 bonus Valentine paper squishies and a fold-over mini pocket valentine card.\n\nWHAT'S INSIDE (23 VALENTINE DESIGNS TOTAL)\n• 8 full-color stuffable Paper Squishy Valentines (2 per page, ~3.3 inches wide, mirrored To:/From: backs):\n  - Mochi Bunny: \"Some bunny loves you!\"\n  - Butter Block: \"We're butter together!\"\n  - Gumdrop: \"I'm stuck on you!\"\n  - Taba Paw: \"You're paw-some!\"\n  - Bread Loaf: \"I loaf you!\"\n  - Cloud: \"You've got me on cloud nine!\"\n  - Mochi Frog: \"I'm hoppy you're my friend!\"\n  - Glitter Dumpling: \"You're one in a dumpling!\"\n• 8 flat classroom Valentine cards (full color AND black-and-white to color, 4 per sheet)\n• 6 bonus standalone Valentine paper squishies (full color AND color-your-own): Heart, Strawberry, BE MINE Conversation Heart, Love Letter, Chocolate Box Mochi and Glitter Dumpling with Heart\n• 1 mini pocket Valentine card (fold-over card + pocket + mini heart paper squishy, full color AND color-your-own)\n• Every back piece is the exact mirror of its front with a clean dashed cut line so the edges meet when you tape them\n\nWHAT YOU RECEIVE\n• Paper_Squishy_Valentines_Letter.pdf: cover + all 8 full-color stuffable paper squishy valentines\n• Flat_Valentine_Cards_Letter.pdf: 8 flat classroom cards in full color and black-and-white\n• Bonus_Valentine_Squishies_Letter.pdf: 6 bonus Valentine squishies + mini pocket card in full color and black-and-white\n• Paper_Squishy_Valentines_A4_PDFs.zip: all three PDFs again, sized for A4 paper at exact 100% scale\n• START_HERE.pdf: cardstock printing tips and step-by-step instructions\n\nHOW TO MAKE A PAPER SQUISHY VALENTINE\n1. Print at Actual Size / 100% on white cardstock (65-110 lb).\n2. Write names on the To:/From: back panel.\n3. Optional: cover with clear packing tape before cutting for a glossy finish.\n4. Cut out the front and matching back on the dashed line.\n5. Tape around the edges, faces out, leaving a small gap.\n6. Stuff with tissue, cotton or fiberfill, tape closed and hand out!\n\nPLEASE NOTE\n• Digital download only. No physical cards, toys or squishies are shipped.\n• The finished paper squishies in the photos are an example of what you can make from the printable pages.\n• Young children may need help with scissors. Paper squishies are craft projects, not toys for children under 3.\n\nART AND USE\nIllustrations were generated with AI from Penny Paws Printables prompts, then checked page by page. Every outline, dashed cut line, pun label and mirrored back is drawn by code. These are generic squishy designs, not affiliated with any toy brand.\nFor personal and classroom use: print as many copies as your family or class needs. Please do not redistribute or resell the files.\n\nNeed help with a download or print? Message Penny Paws Printables through your Etsy purchase receipt with the file name and page number.",
+      "collection": "Kids & Coloring",
+      "price": "3.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4629324199",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/0ef7ce6f5bc4-01_listing.jpg",
+          "sha256": "0ef7ce6f5bc4e8657df85b8f395c81a108c76809e99be73f73d364a1494f457b",
+          "bytes": 1206955,
+          "alt": "Paper Squishy Valentines printable - photo of three finished stuffed Valentine paper squishies (Mochi Bunny, Glitter Dumpling, Butter Block with cute puns) and cut-out classroom valentine cards on a pink craft table with scissors and tape. Digital download."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/31bb6c378fd3-02_listing.jpg",
+          "sha256": "31bb6c378fd3ea05b2c8377a7e72ded554fdacc5fa62a8bbdd5b1fdf0fd2c667",
+          "bytes": 968673,
+          "alt": "Full-color classroom Paper Squishy Valentines page beside finished stuffed paper squishy valentines showing the To and From writing panel on the back"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/33affc85e66a-03_listing.jpg",
+          "sha256": "33affc85e66a10038ac55d29b4d9d955460192e928bda5e87a546a082d49e369",
+          "bytes": 761534,
+          "alt": "All 8 stuffable Paper Squishy Valentine designs in full color with mirrored To and From backs: bunny, butter, gumdrop, paw, loaf, cloud, frog and glitter dumpling"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/93d6acee129d-04_listing.jpg",
+          "sha256": "93d6acee129d7aff5e71da84f71c7493703bfc391556165183a76fa243037635",
+          "bytes": 912482,
+          "alt": "8 flat classroom Valentine cards in full color and black-and-white to color, four cards per sheet for quick cutting"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/d6a88b42d0b7-05_listing.jpg",
+          "sha256": "d6a88b42d0b7911e367d062bff7b9bb5d6baf5fd063f00e6a1a71be00a4b0e6d",
+          "bytes": 718831,
+          "alt": "Close-up of the Glitter Dumpling and Mochi Frog paper squishy valentines showing crisp outlines, cute puns and dashed cut lines"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/ee721a7909a0-06_listing.jpg",
+          "sha256": "ee721a7909a02f6ccf9d207c89b98ffe36ed5ffd7b046ebadcab9df40f252946",
+          "bytes": 563732,
+          "alt": "Bonus mini pocket Valentine card - fold-over card with glue-on pocket and mini heart paper squishy inside, in full color and black-and-white"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/d5cf95a7a7e9-07_listing.jpg",
+          "sha256": "d5cf95a7a7e946e58bb1b3cd545a4e8aa2f1b8d421cc413a37411feaedbbe800",
+          "bytes": 617553,
+          "alt": "6 bonus standalone Valentine paper squishies in full color and color-your-own: heart, strawberry, BE MINE conversation heart, love letter, chocolate box mochi and dumpling with heart"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/2d683f63a2d3-08_listing.jpg",
+          "sha256": "2d683f63a2d3397460a165476fedc6e5caf18b338b8a6a200fd9c083d3c4d8df",
+          "bytes": 966286,
+          "alt": "Complete overview of every printable sheet in the Paper Squishy Valentines pack"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/39ccdf6faec6-09_listing.jpg",
+          "sha256": "39ccdf6faec6c179b71f240a53627b6640572227302115a4cd17d79b8a44744d",
+          "bytes": 632504,
+          "alt": "How to make a Paper Squishy Valentine in 6 simple steps - print on cardstock, write names on the back, cut, tape, stuff and squish"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/paper-squishy-valentine/0fbbd34c9544-10_listing.jpg",
+          "sha256": "0fbbd34c95442fc3f27b9b022409b9d2d535eb6f6cc3289344c62d63eec0ac98",
+          "bytes": 638393,
+          "alt": "What you get - 8 stuffable squishy valentines, 8 flat classroom cards, 6 bonus Valentine squishies, mini pocket card, Letter and A4 PDFs and a START HERE guide. Digital download, no physical item is shipped."
+        }
+      ],
+      "features": [
+        "23 Valentine designs in one pack: 8 stuffable classroom paper squishy valentines, 8 flat cards, 6 bonus squishies and 1 mini pocket card",
+        "8 full-color stuffable classroom paper squishy valentines with real puns and mirrored To:/From: backs",
+        "8 flat classroom valentine cards in full color and black-and-white to color",
+        "6 bonus standalone Valentine paper squishies in full color and black-and-white",
+        "1 fold-over mini pocket valentine card with a mini heart squishy",
+        "Exact code-mirrored fronts and backs with dashed cut lines",
+        "Letter PDFs, matching A4 PDFs ZIP and a START HERE guide"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Do I have to stuff every classroom valentine?",
+          "a": "No. You get 8 stuffable paper squishy valentines AND 8 flat classroom valentine cards (4 per sheet) so you can mix and match or cut flat cards quickly for a whole class."
+        },
+        {
+          "q": "What paper should I use?",
+          "a": "Print on white cardstock (65 to 110 lb) at Actual Size / 100% so the cards feel sturdy and fronts match backs exactly."
+        },
+        {
+          "q": "Will the front and back line up?",
+          "a": "Yes. Every back is drawn in code as the exact mirror of its front with a matching dashed cut line."
+        },
+        {
+          "q": "Are physical valentines shipped?",
+          "a": "No. This is an instant digital download PDF pack you print at home."
+        }
+      ],
+      "related": [
+        "squishy-valentine",
+        "paper-squishy",
         "squishy-coloring"
       ],
       "book": null,
@@ -1671,6 +1782,116 @@
           "alt": "Three finished paper squishies, colored, cut out and stuffed"
         }
       ]
+    },
+    {
+      "id": "squishy-valentine",
+      "name": "Squishy Valentine's Coloring Pages",
+      "title": "20 Printable Squishy Valentine's Coloring Pages with Colored Examples",
+      "hook": "Need a sweet, screen-free Valentine's Day activity for kids who collect squishies? The glitter dumpling, butter block, jelly cube, taba paw and mochi crew are celebrating friendship across 20 printable coloring pages, and every page comes with a fully colored example.",
+      "description": "Need a sweet, screen-free Valentine's Day activity for kids who collect squishies? The glitter dumpling, butter block, jelly cube, taba paw and mochi crew are celebrating friendship across 20 printable coloring pages, and every page comes with a fully colored example.\n\nIt's an instant download, so it is ready in minutes for classroom Valentine parties, Valentine baskets, playdates or a cozy February afternoon at home.\n\nWHAT'S INSIDE\n• Friendship moments: Hearts for Friends, Valentine Mailbox, Card Making Table, Friendship Tea Party, Heart Swing, Squad Group Hug, Class Valentine Party and Best Friends\n• Sweet treats: Conversation Hearts (BE MINE, HUGS, XOXO, BFF), Strawberries and Chocolates, Heart Cookie Baking, Sweet Treats Box, Sweetheart Sundae and Heart Lollipop Garden\n• Cute scenes: Heart Squishies, Cupid Wing Mochi, Heart Balloons and Heart Cloud\n• Two bubble-letter pages: Love You a Bunch and Happy Valentine's Day\n\nEASY WAYS TO USE IT\n• Print a stack for a school classroom Valentine party table\n• Staple or ribbon-tie the pages into a homemade coloring book for a kid's Valentine basket\n• Tuck a few printed pages and crayons into a friend's Valentine gift bag\n• Print as many copies as your family or classroom needs\n\nWHAT YOU RECEIVE\n• Squishy_Valentines_20_PDFs.zip: the 20 pages as one US Letter PDF and one A4 PDF (the same 20 designs in each)\n• Squishy_Valentines_20_Colored_Examples.pdf: every page fully colored, for ideas\n• Squishy_Valentines_20_PNGs.zip: 20 single PNG pages, one per design\n• START_HERE.pdf: how to print\n\nWHAT YOU NEED\n• A PDF reader and a printer. Print at Actual Size / 100%, one-sided.\n• Crayons, colored pencils or markers. Put scrap paper under marker pages.\n\nPLEASE NOTE\n• Digital download only. No physical book, toys or squishies are shipped.\n• The coloring pages are black and white; the colored examples come as their own PDF.\n• Looking for more? The original 25-page Squishy Coloring Book and Paper Squishy Valentines are in the shop too.\n\nART AND USE\nIllustrations were generated with AI from Penny Paws Printables prompts based on our squishy characters, then checked page by page and prepared as coloring pages. These are generic squishy designs, not affiliated with any toy brand.\nFor personal or classroom coloring use: print as many copies as your family or class needs. Please do not redistribute or resell the files.\n\nNeed help with a download or print? Message Penny Paws Printables through your Etsy purchase receipt with the file name and page number.",
+      "collection": "Kids & Coloring",
+      "price": "3.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4629332180",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/23db7fae71fb-01_listing.jpg",
+          "sha256": "23db7fae71fb1b26df11a5dc1e58f8e382697fe5f434570e5094455cc94110b9",
+          "bytes": 1045455,
+          "alt": "Squishy Valentine's coloring book cover - a glitter dumpling squishy holding a red heart with a butter block, taba paw with bow, purple gumdrop, aqua jelly cube and pink bunny over an open book showing the real Hearts for Friends page in black and white and its colored version. 20 printable pages, colored examples included, digital download."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/4b3c93e32716-02_listing.jpg",
+          "sha256": "4b3c93e327163c326d4ed9d9bd7c3cf34ba3dcc6c717c7e4127e5eba83c0ccb1",
+          "bytes": 816046,
+          "alt": "The Valentine Mailbox coloring page in black and white beside its fully colored example, with squishy friends dropping valentines into a heart mailbox"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/a4b2db3a6c37-03_listing.jpg",
+          "sha256": "a4b2db3a6c370bc8c2232ed6cd4e776b2b17002a7555147f17cc8b52cb5b57dc",
+          "bytes": 782349,
+          "alt": "Ready for class Valentine parties tonight - instant download, print and staple a homemade coloring book, print copies for the whole family or classroom. Shown with the Class Valentine Party coloring page"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/8ed3486c8438-04_listing.jpg",
+          "sha256": "8ed3486c84380ef0bd3ba9030c2c26a32ec855f719b78cfb7dae53e3587ce649",
+          "bytes": 1072297,
+          "alt": "Colored examples of three pages - conversation hearts, heart balloons, and a sweetheart ice cream sundae"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/1ad55003cc8e-05_listing.jpg",
+          "sha256": "1ad55003cc8e97b216952e0a2a2a5e9d856325230d2da643cc61f31e44833780",
+          "bytes": 849868,
+          "alt": "Close-up of the Card Making Table page showing thick black outlines and cute craft details next to the whole page"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/6f96856ef0f8-06_listing.jpg",
+          "sha256": "6f96856ef0f84c3853eb4bb7b25d5a379f18d5b6835f5ae56d0ac63f7891f7d1",
+          "bytes": 914605,
+          "alt": "Two coloring pages side by side - Friendship Tea Party and Heart Cookie Baking"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/1d8e2e00db83-07_listing.jpg",
+          "sha256": "1d8e2e00db83a6ca1deb1ddbdbb56a5c0abc063c10c94b91359e6a720a5a54a9",
+          "bytes": 986522,
+          "alt": "Three coloring pages - Love You a Bunch bouquet, Happy Valentine's Day lettering, and Squad Group Hug"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/e56078c0d524-08_listing.jpg",
+          "sha256": "e56078c0d52456d04772ba6698b1f4adde60e96feba68998b7ed7de96ca17f3c",
+          "bytes": 1294157,
+          "alt": "All 20 Valentine coloring pages fully colored, as a numbered grid"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/c3cd551197cd-09_listing.jpg",
+          "sha256": "c3cd551197cdd1b0771e995319fd4805e16e5bac4e284bb9b85e2e3ec42528db",
+          "bytes": 1197839,
+          "alt": "All 20 black-and-white Valentine coloring pages, as a numbered grid"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-valentine/47298c8b3c4a-10_listing.jpg",
+          "sha256": "47298c8b3c4a00f6ef3b59caafc96aea0d9f306958c49024ba767ed5040bad7d",
+          "bytes": 595585,
+          "alt": "What you get - Letter and A4 PDFs, a colored examples PDF and 20 single PNG pages. Digital download, no physical item is shipped"
+        }
+      ],
+      "features": [
+        "20 different friendship-themed Valentine coloring pages, plus a colored example of every page",
+        "Card making, valentine mailbox, heart cookies, tea party, balloons, sundaes and class party scenes",
+        "Love You a Bunch and Happy Valentine's Day bubble-letter pages",
+        "Glitter dumplings, butter, gumdrops, jelly cubes, taba paws and mochi characters",
+        "One US Letter PDF and one A4 PDF with the same 20 designs",
+        "20 single PNG pages and a START HERE printing guide"
+      ],
+      "formats": [
+        "pdf",
+        "png"
+      ],
+      "faq": [
+        {
+          "q": "How many coloring pages are included?",
+          "a": "20 different designs. The Letter and A4 PDFs contain the same 20 designs, not 40 different designs."
+        },
+        {
+          "q": "What files do I get?",
+          "a": "A START_HERE.pdf printing guide, a ZIP with one US Letter PDF and one A4 PDF, a ZIP of 20 single PNG pages and a PDF of every page fully colored."
+        },
+        {
+          "q": "Are the pages suitable for a school classroom?",
+          "a": "Yes. Every page is friendship-themed, sweet and secular, made for kids and school Valentine parties."
+        },
+        {
+          "q": "Are the pages in color?",
+          "a": "The pages you print to color are black and white. A separate PDF shows every page fully colored, for ideas."
+        }
+      ],
+      "related": [
+        "squishy-coloring",
+        "paper-squishy-valentine",
+        "squishy-christmas"
+      ],
+      "book": null,
+      "site_pages": []
     }
   ],
   "books": [
