@@ -50,7 +50,12 @@ test("every product in the feed carries only the public fields", () => {
 
 test("the feed names no package id, tester link or address off the stores and the media bucket", () => {
   const text = JSON.stringify(feed);
-  assert.doesNotMatch(text, /\bcom\.[a-z]+\.[a-z]+/, "a package id");
+  // A public game's store address names its package (details?id=com...), and that address is public.
+  // A package id anywhere else is not.
+  const stores = feed.games.map((game) => game.play_url).filter(Boolean);
+  for (const url of stores) assert.match(url, /^https:\/\/play\.google\.com\/store\/apps\/details\?id=[a-z0-9_.]+$/i, `store address ${url}`);
+  const outsideStores = stores.reduce((rest, url) => rest.replaceAll(JSON.stringify(url), '""'), text);
+  assert.doesNotMatch(outsideStores, /\bcom\.[a-z]+\.[a-z]+/, "a package id");
   assert.doesNotMatch(text, /apps\/testing/, "a closed-test link");
   for (const game of feed.games) {
     if (game.status !== "live") assert.equal(game.tester_url, null, `${game.id} is not live but carries a tester link`);
@@ -91,7 +96,9 @@ test("every printable's listing pictures, each shelf book's cover and their site
   const onShelf = feed.books.filter((b) => shelf.includes(b.id));
   const listing = feed.printables.flatMap((p) => p.images);
   const pages = new Set([...feed.printables, ...onShelf].flatMap((row) => row.site_pages).map((p) => p.sha256));
-  assert.equal(pictures.length, listing.length + onShelf.length + pages.size, "listing pictures, shelf covers and site pages, nothing else");
+  // Two listings may share a picture (the slime toppers show the kit's), and it is fetched once.
+  const named = new Set([...listing.map((image) => image.sha256), ...onShelf.map((book) => book.cover.sha256), ...pages]);
+  assert.equal(pictures.length, named.size, "listing pictures, shelf covers and site pages, nothing else");
   for (const sha of pages) assert.ok(pictures.includes(sha), `site page ${sha.slice(0, 12)} is not fetched`);
   for (const image of listing) assert.ok(pictures.includes(image.sha256), `listing picture ${image.url} is not fetched`);
   for (const book of onShelf) assert.ok(pictures.includes(book.cover.sha256), `book ${book.id} has no cover fetched`);

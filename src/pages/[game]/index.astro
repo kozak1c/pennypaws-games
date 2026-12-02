@@ -1,5 +1,6 @@
 ---
-// The page for a game that is not out yet. It says "Coming soon" where a store button will go.
+// The page for each game but Squishy Bop!: a Google Play button once its store page is public (Early
+// Access), and only the "Coming soon" chip before that.
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
@@ -46,6 +47,7 @@ const others = allGames.filter((g) => g.id !== game.id);
             </div>
           </div>
           <p class="tray__line">{game.tagline}</p>
+          {game.play && <a class="candy candy--white" href={game.play.href}>{game.play.label}</a>}
         </div>
       </div>
     </section>

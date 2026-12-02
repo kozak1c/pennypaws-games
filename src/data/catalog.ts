@@ -31,7 +31,7 @@ const feedImage = (image: { url: string; sha256: string }): ImageMetadata => {
   return hit.default;
 };
 
-// The brand's own addresses. `play` stands in for a game's tester link until the feed carries one.
+// The brand's own addresses. A game's store address is the feed's (`play_url`), never typed here.
 export const stores = {
   // The shop's own Etsy address: visits through it count for Etsy's Share & Save fee credit,
   // which needs the site to show its own privacy policy and terms of use (/privacy/, /terms/).
@@ -39,7 +39,6 @@ export const stores = {
   instagram: 'https://www.instagram.com/pennypaws.games/',
   facebook: 'https://www.facebook.com/pennypawsprintables',
   email: 'pennypawsgames@gmail.com',
-  play: 'https://play.google.com/store/apps',
 };
 
 export interface Pic {
@@ -397,12 +396,29 @@ export const books: Book[] = inOrder(
 
 // ---- Squishy Bop! ------------------------------------------------------------------------------
 
+/** Where a game stands. A game in testing whose store page is public (the feed gives a store
+ * address only then) is in Google Play's open testing, which Play calls Early Access. */
+export type GameStage = 'out' | 'early' | 'testing' | 'soon';
+export const gameStage = (g: FeedGame): GameStage =>
+  g.status === 'live' ? 'out' : g.status === 'testing' ? (g.play_url ? 'early' : 'testing') : 'soon';
+
 /** How the site says where a game stands. */
-export const statusWords = {
-  'coming-soon': 'Coming soon',
+export const stageWords: Record<GameStage, string> = {
+  out: 'Out now on Google Play',
+  early: 'Early Access on Google Play',
   testing: 'In testing on Android',
-  live: 'On Google Play',
-} as const;
+  soon: 'Coming soon',
+};
+
+/** The store button a game's page shows: only once its Google Play page is public. */
+export const playButton = (g: FeedGame): { href: string; label: string } | undefined =>
+  g.play_url ? { href: g.play_url, label: 'Get it on Google Play' } : undefined;
+
+/** What a grown-up should know about Early Access, said the same way on every game in it. */
+export const earlyAccessFact = (name: string) => ({
+  term: 'Early Access',
+  text: `${name} is in Early Access on Google Play: anyone can install it today while we keep adding to it, so it may change between updates.`,
+});
 
 export const feedGame = (id: string): FeedGame => {
   const hit = feedGames.find((g) => g.id === id);
@@ -463,10 +479,6 @@ const bopWords = {
     },
     { term: 'Accounts', text: 'None. There’s no sign-in, and progress stays on the device.' },
     { term: 'Reading', text: 'Big words are read aloud, so early readers can play too.' },
-    {
-      term: 'Joining the test',
-      text: 'Squishy Bop! is in testing on Android. The button takes you to Google Play to opt in with your Google account.',
-    },
   ],
 };
 checkNumbers('Game "squishy-bop"', [bopWords.pitch, bopWords.promise, bopWords.parts, bopWords.grownUps], saidOfGame(bop));
@@ -475,10 +487,11 @@ export const squishyBop = {
   id: bop.id,
   name: smart(bop.name),
   tagline: smart(bop.tagline),
-  status: statusWords[bop.status],
+  stage: gameStage(bop),
+  status: stageWords[gameStage(bop)],
   /** Who it is for: the game's own ages, from the feed. */
   forWhom: agesWords(bop),
-  testerUrl: bop.tester_url ?? bop.play_url ?? stores.play,
+  play: playButton(bop),
   icon: { src: img('games/squishy-bop/icon.webp'), alt: '' },
   feature: {
     src: img('games/squishy-bop/feature.webp'),
