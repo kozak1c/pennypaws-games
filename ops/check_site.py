@@ -48,7 +48,7 @@ SITE = "https://pennypawsgames.com"  # only used to resolve relative links; noth
 # the product feed) and set with modest headroom (the largest file then is in the comment);
 # raise one only on purpose.
 KB = 1024
-MAX_HTML_BYTES = 48 * KB          # a page; largest 41,313 (the home page)
+MAX_HTML_BYTES = 64 * KB          # a page; largest 56,871 (the home page with 21 printables, 2026-12-02)
 BUDGETS = {
     ".html": MAX_HTML_BYTES,
     ".css": 44 * KB,              # the one stylesheet, 35,901
@@ -68,8 +68,9 @@ BUDGET_EXCEPTIONS = {
     r"^_astro/[0-9a-f]{16}\.": 1024 * KB,
 }
 KIND_TOTALS = {".js": 448 * KB}   # every script together; 376,456
-# The 14-printable catalog with four birthday galleries builds to 20,611,747 bytes.
-TOTAL_BUDGET = 22 * 1024 * KB
+# The 14-printable catalog with four birthday galleries built to 20,611,747 bytes; the 21-printable
+# catalog (the slime birthday set and Glitter Dumpling added, 2026-12-02) builds to 28,457,308.
+TOTAL_BUDGET = 32 * 1024 * KB
 
 # attribute -> tags whose value is a resource the browser loads by itself
 RESOURCE_ATTRS = {

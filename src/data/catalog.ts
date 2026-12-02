@@ -31,7 +31,7 @@ const feedImage = (image: { url: string; sha256: string }): ImageMetadata => {
   return hit.default;
 };
 
-// The brand's own addresses. `play` stands in for a game's tester link until the feed carries one.
+// The brand's own addresses. A game's store address is the feed's (`play_url`), never typed here.
 export const stores = {
   // The shop's own Etsy address: visits through it count for Etsy's Share & Save fee credit,
   // which needs the site to show its own privacy policy and terms of use (/privacy/, /terms/).
@@ -39,7 +39,6 @@ export const stores = {
   instagram: 'https://www.instagram.com/pennypaws.games/',
   facebook: 'https://www.facebook.com/pennypawsprintables',
   email: 'pennypawsgames@gmail.com',
-  play: 'https://play.google.com/store/apps',
 };
 
 export interface Pic {
@@ -116,6 +115,10 @@ export interface Printable {
   /** "A look inside": the printable's Etsy listing pictures from the feed, all but its cover. */
   gallery: Pic[];
   seasonal?: boolean;
+  /** The shop's collection, from the feed: the printables page groups by it. */
+  collection: string;
+  /** Printables the listing names as going with this one (a kit for its pieces), from the feed. */
+  related: string[];
   book?: string;
   pair?: { blank: Pic; colored: Pic; caption: string };
   made?: { pic: Pic; caption: string };
@@ -267,6 +270,18 @@ const printableWords: Record<string, PrintableWords> = {
     ],
     seasonal: true,
   },
+  // Products the site has only a card line for; the rest of their words are the listing's.
+  'squishy-birthday': { line: 'Name flags, toppers, invitations and paper squishies to make.' },
+  'squishy-birthday-invitation': { line: 'Their name in jelly letters, for the group chat or printed.' },
+  'squishy-birthday-banner': { line: 'Their name in big painted jelly letters, one flag per letter.' },
+  'squishy-birthday-toppers': { line: 'Their name and age on the cake, squishies on the cupcakes.' },
+  'slime-birthday': { line: 'Every piece in the slime they pick: glossy, glitter or fluffy.' },
+  'slime-birthday-invitation': { line: 'Drips in the slime they pick, with matching thank-you cards.' },
+  'slime-birthday-banner': { line: 'Their name on slime-dripping flags, in the slime they pick.' },
+  'slime-birthday-toppers': { line: 'A slime puddle cake topper and slime buddy cupcake toppers.' },
+  'glitter-dumpling-coloring': { line: '20 scenes to color, then three paper squishies to make.' },
+  'squishy-valentine': { line: '20 Valentine pages, each with a colored example.' },
+  'paper-squishy-valentine': { line: 'Classroom valentines kids can squeeze, with To and From backs.' },
 };
 
 type FeedPrintable = CollectionEntry<'printables'>['data'];
@@ -276,6 +291,15 @@ type FeedGame = CollectionEntry<'games'>['data'];
 const feedPrintables = (await getCollection('printables')).map((entry) => entry.data);
 const feedBooks = (await getCollection('books')).map((entry) => entry.data);
 export const feedGames = (await getCollection('games')).map((entry) => entry.data);
+
+/** The printables page's heading for each of the shop's collections, in the order it shows them; another
+ * collection keeps its own name and comes last. */
+export const collectionWords: Record<string, string> = {
+  'Events & Parties': 'Birthday parties',
+  'Kids & Coloring': 'Coloring and paper crafts',
+  'Holidays & Seasonal': 'Cozy color by number',
+  'Game Night': 'Family mystery games',
+};
 
 /** What a printable's listing says about it: the facts the site's words are checked against. */
 const said = (p: FeedPrintable) => [p.name, p.title, p.hook, p.description, p.features, p.faq, p.price];
@@ -298,6 +322,8 @@ export const printables: Printable[] = inOrder(feedPrintables, Object.keys(print
     facts: words.facts ?? [],
     gallery: p.images.filter((_, i) => i !== coverAt).map((image) => ({ src: feedImage(image), alt: smart(image.alt) })),
     seasonal: words.seasonal,
+    collection: p.collection,
+    related: p.related,
     book: p.book ?? undefined,
     pair,
     made,
@@ -397,12 +423,33 @@ export const books: Book[] = inOrder(
 
 // ---- Squishy Bop! ------------------------------------------------------------------------------
 
+/** Where a game stands. A game in testing whose store page is public (the feed gives a store
+ * address only then) is in Google Play's open testing, which Play calls Early Access. */
+export type GameStage = 'out' | 'early' | 'testing' | 'soon';
+export const gameStage = (g: FeedGame): GameStage =>
+  g.status === 'live' ? 'out' : g.status === 'testing' ? (g.play_url ? 'early' : 'testing') : 'soon';
+
 /** How the site says where a game stands. */
-export const statusWords = {
-  'coming-soon': 'Coming soon',
+export const stageWords: Record<GameStage, string> = {
+  out: 'Out now on Google Play',
+  early: 'Early Access on Google Play',
   testing: 'In testing on Android',
-  live: 'On Google Play',
-} as const;
+  soon: 'Coming soon',
+};
+
+/** The chip that says where a game stands: Early Access looks different from out now, so a parent
+ * scanning the games can tell the finished one from the ones still growing. */
+export const stageChip = (stage: GameStage) => (stage === 'early' ? 'chip chip--early' : 'chip chip--navy');
+
+/** The store button a game's page shows: only once its Google Play page is public. */
+export const playButton = (g: FeedGame): { href: string; label: string } | undefined =>
+  g.play_url ? { href: g.play_url, label: 'Get it on Google Play' } : undefined;
+
+/** What a grown-up should know about Early Access, said the same way on every game in it. */
+export const earlyAccessFact = (name: string) => ({
+  term: 'Early Access',
+  text: `${name} is in Early Access on Google Play: anyone can install it today while we keep adding to it, so it may change between updates.`,
+});
 
 export const feedGame = (id: string): FeedGame => {
   const hit = feedGames.find((g) => g.id === id);
@@ -463,10 +510,6 @@ const bopWords = {
     },
     { term: 'Accounts', text: 'None. There’s no sign-in, and progress stays on the device.' },
     { term: 'Reading', text: 'Big words are read aloud, so early readers can play too.' },
-    {
-      term: 'Joining the test',
-      text: 'Squishy Bop! is in testing on Android. The button takes you to Google Play to opt in with your Google account.',
-    },
   ],
 };
 checkNumbers('Game "squishy-bop"', [bopWords.pitch, bopWords.promise, bopWords.parts, bopWords.grownUps], saidOfGame(bop));
@@ -475,10 +518,11 @@ export const squishyBop = {
   id: bop.id,
   name: smart(bop.name),
   tagline: smart(bop.tagline),
-  status: statusWords[bop.status],
+  stage: gameStage(bop),
+  status: stageWords[gameStage(bop)],
   /** Who it is for: the game's own ages, from the feed. */
   forWhom: agesWords(bop),
-  testerUrl: bop.tester_url ?? bop.play_url ?? stores.play,
+  play: playButton(bop),
   icon: { src: img('games/squishy-bop/icon.webp'), alt: '' },
   feature: {
     src: img('games/squishy-bop/feature.webp'),

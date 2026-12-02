@@ -15,6 +15,7 @@ interface Props {
 const { item } = Astro.props;
 const paperback = books.find((b) => b.id === item.book);
 const squishy = item.id.includes('squish');
+const goesWith = item.related.flatMap((id) => printables.filter((p) => p.id === id));
 const galleryThumbs = await Promise.all(item.gallery.map((pic) => getImage({ src: pic.src, width: 112 })));
 ---
 
@@ -107,6 +108,25 @@ const galleryThumbs = await Promise.all(item.gallery.map((pic) => getImage({ src
           </div>
         </div>
         <a class="candy candy--red justify-self-start" href={item.etsy}>Buy on Etsy, {item.price}</a>
+      </section>
+    )}
+
+    {goesWith.length > 0 && (
+      <section
+        class:list={[
+          'tray tray--heart',
+          // One or two cards: the heading stands beside them on desktop, so the tray holds no empty half.
+          goesWith.length === 1 && 'desk:grid-cols-[minmax(0,1fr)_minmax(0,19rem)] desk:items-center',
+          goesWith.length === 2 && 'desk:grid-cols-[minmax(0,1fr)_minmax(0,38rem)] desk:items-center',
+        ]}
+        aria-labelledby="h-with"
+      >
+        <h2 class="tray__title text-[clamp(1.625rem,1.2rem+1.8vw,2.5rem)]" id="h-with">Goes well with it</h2>
+        <div class:list={['rail', goesWith.length === 1 ? 'rail--one' : goesWith.length === 2 ? 'rail--two' : 'rail--three']}>
+          {goesWith.map((p) => (
+            <Card href={`/printables/${p.id}/`} name={p.name} line={p.line} price={p.price} cover={p.cover} kind="Print at home" button="See what’s inside" />
+          ))}
+        </div>
       </section>
     )}
 
