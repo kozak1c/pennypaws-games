@@ -13,8 +13,9 @@ const groups = [...new Set(everyday.map((p) => p.collection))].sort((a, b) => ra
   title: collectionWords[collection] ?? collection,
   rows: everyday.filter((p) => p.collection === collection),
 }));
-// Three across, or four when three would leave one card alone on the last row.
-const rail = (n: number) => (n % 3 === 1 ? 'rail' : 'rail rail--three');
+// Three across, or four when three would leave one card alone on the last row or four fill every row
+// (a birthday set of four then starts on its own row).
+const rail = (n: number) => (n % 3 === 1 || n % 4 === 0 ? 'rail' : 'rail rail--three');
 ---
 
 <Base

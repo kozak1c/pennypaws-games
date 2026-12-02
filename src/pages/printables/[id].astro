@@ -114,7 +114,7 @@ const galleryThumbs = await Promise.all(item.gallery.map((pic) => getImage({ src
     {goesWith.length > 0 && (
       <section class="tray tray--heart" aria-labelledby="h-with">
         <h2 class="tray__title text-[clamp(1.625rem,1.2rem+1.8vw,2.5rem)]" id="h-with">Goes well with it</h2>
-        <div class:list={['rail', goesWith.length === 2 ? 'rail--two' : 'rail--three']}>
+        <div class:list={['rail', goesWith.length <= 2 ? 'rail--two' : 'rail--three']}>
           {goesWith.map((p) => (
             <Card href={`/printables/${p.id}/`} name={p.name} line={p.line} price={p.price} cover={p.cover} kind="Print at home" button="See what’s inside" />
           ))}
