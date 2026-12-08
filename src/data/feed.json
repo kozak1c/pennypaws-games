@@ -29,15 +29,15 @@
       "facts": {
         "animal_count": 24,
         "brain_minigame_count": 7,
-        "character_appearance_count": 4,
-        "character_reaction_count": 12,
+        "character_appearance_count": 7,
+        "character_reaction_count": 16,
         "colour_count": 12,
         "dare_count_about_player": 12,
-        "dare_count_classic": 62,
+        "dare_count_classic": 60,
         "dare_count_guessing": 4,
         "dare_count_paired": 3,
         "dare_count_pass": 30,
-        "dare_count_timed": 11,
+        "dare_count_timed": 13,
         "dare_pack_count": 4,
         "dare_pack_count_pass": 3,
         "free_minigame_count": 24,
@@ -280,7 +280,11 @@
           "a": "One 40-page US Letter PDF with 30 mystery pages, a how-it-works page, a color test page, a \"this book belongs to\" page and 5 answer pages."
         }
       ],
-      "related": [],
+      "related": [
+        "mosaics-bundle",
+        "cozy-winter-mosaics",
+        "cozy-christmas-mosaics"
+      ],
       "book": null,
       "site_pages": []
     },
@@ -354,7 +358,11 @@
           "a": "One 40-page US Letter PDF with 30 mystery pages, a how-it-works page, a color test page and 5 answer pages."
         }
       ],
-      "related": [],
+      "related": [
+        "mosaics-bundle",
+        "cozy-winter-mosaics",
+        "cozy-cats-mosaics"
+      ],
       "book": "cozy-christmas-mosaics",
       "site_pages": []
     },
@@ -444,7 +452,108 @@
           "a": "One 40-page US Letter PDF with 30 mystery pages, a how-it-works page, a color test page, a \"this book belongs to\" page and 5 answer pages."
         }
       ],
-      "related": [],
+      "related": [
+        "mosaics-bundle",
+        "cozy-cats-mosaics",
+        "cozy-christmas-mosaics"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
+      "id": "glitter-dumpling-coloring",
+      "name": "Glitter Dumpling and the Starlight Parade",
+      "title": "Glitter Dumpling Coloring Pages with Paper Squishies and Activities",
+      "hook": "Color a glitter dumpling, then make one you can actually squish. Join Pip on the Starlight Parade as a jelly cube ferries friends across a pond, a claw machine picks up a star, and tiny steamer baskets swing from a clockwork carousel.",
+      "description": "Color a glitter dumpling, then make one you can actually squish. Join Pip on the Starlight Parade as a jelly cube ferries friends across a pond, a claw machine picks up a star, and tiny steamer baskets swing from a clockwork carousel.\n\nInside the coloring book\n• 20 black-and-white coloring pages, from 6 easy designs with roomy shapes to 8 playful scenes and 6 detailed illustrations.\n• 3 paper squishies to make. Color the matching front and back of Pip, Dot or Jumbo, cover them with clear tape, cut them out and add a little tissue stuffing.\n• 2 bonus activities. Hunt for 18 squishy words and a mystery word, then see if you can spot all 7 changes in Boba’s ribbon shop.\n\nYour four PDF downloads\n• US Letter coloring book, with all 20 scenes, 3 craft templates and both puzzles.\n• A4 coloring book, with the same pages sized for A4 paper.\n• Color guide, with a full-color example of every scene plus colored front-and-back patterns for all three squishies. Print the colored patterns if you want to go straight to cutting and stuffing.\n• Answer key for both puzzles.\n\nPick your paper size and print any pages you like, single-sided. For the paper toys, print at 100% or Actual Size. You’ll need paper, scissors, clear tape and a little tissue. The finished Pip in the gallery shows how your paper craft can look.\n\nThis is an instant digital download. You’ll receive printable files and supply your own craft materials. For personal use, print as many copies as your family needs.\n\nPenny Paws Printables created the illustrations with the help of AI tools. Each scene began with a black-and-white drawing, and its outlines were preserved in the color guide.",
+      "collection": "Kids & Coloring",
+      "price": "3.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4624791874",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/51b20f79fc22-01_listing.jpg",
+          "sha256": "51b20f79fc22b434c8fb6e7bd3ff507721ff91b909fddc4cd506442b05740f26",
+          "bytes": 1654725,
+          "alt": "Pip the pink glitter dumpling peeks out of a bamboo steamer beside the printable carousel coloring page. A gold star shows 20 pages, and a mint ribbon announces bonus paper squishies and activities."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/63f6a78def07-02_listing.jpg",
+          "sha256": "63f6a78def072690c5b2f850ddf4ab08db7d7c9ac26b36a819992b1b72a6b70a",
+          "bytes": 1201620,
+          "alt": "A black-and-white pond scene and its matching full-color example show Pip and a star lantern riding a jelly cube past water lilies."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/38776cf29d14-03_listing.jpg",
+          "sha256": "38776cf29d149f8120eaa57bd3ad109268bed212b98cbc3994f1e8df73805c2b",
+          "bytes": 1115618,
+          "alt": "Three black-and-white previews show an easy bouncing dumpling, a playful ribbon shop and a detailed clockwork carousel."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/5b3649ad49c1-04_listing.jpg",
+          "sha256": "5b3649ad49c1d378adc0f1e0f4c60b789e68bd05f7d06daceef85ce309214ee8",
+          "bytes": 1280615,
+          "alt": "Pink Pip, mint Dot and golden Jumbo show the three different paper squishy patterns and their finished widths."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/57d97bd59845-05_listing.jpg",
+          "sha256": "57d97bd598458ad17cf87a134aedd1e7d36414d50d23b444eb581e404e454e3b",
+          "bytes": 942461,
+          "alt": "A preview of the squishy word search sits beside the two pictures for the spot-the-difference puzzle."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/932b4b85fc12-06_listing.jpg",
+          "sha256": "932b4b85fc12e6a24f6c24ff5b8ce47f2c0ceaa9ab9d0415b6847dedc3e8fe99",
+          "bytes": 2092649,
+          "alt": "The first ten scenes in color show Pip in a bamboo steamer, a thimble, a jelly-cube ferry and a firefly fitting."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/035d854a3fff-07_listing.jpg",
+          "sha256": "035d854a3fff035456fefaa0169d83ba023537fe8e5c938e606adcab6b0fca69",
+          "bytes": 2291420,
+          "alt": "The last ten scenes in color include a button bridge, a star in a claw machine, the carousel and the lantern parade."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/c5fc73eb652b-08_listing.jpg",
+          "sha256": "c5fc73eb652b715e0e1f0b126637f3dfab4605eaf3a3e1121f7a9dbb7b905273",
+          "bytes": 1179081,
+          "alt": "Finished craft mockup of a puffy pink Pip paper squishy with a clear taped seam, shown beside coloring and craft supplies."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/glitter-dumpling-coloring/dc663a7d98e9-09_listing.jpg",
+          "sha256": "dc663a7d98e9a5e20d350d3a3f68c9e11c82d6173d82be53347463fae741d265",
+          "bytes": 1372716,
+          "alt": "Four PDF downloads include US Letter and A4 coloring books, a color guide for all twenty scenes and three paper squishies, and an answer key for both puzzles."
+        }
+      ],
+      "features": [
+        "20 black-and-white scenes in three levels of detail",
+        "US Letter and A4 coloring books",
+        "Three matched front-and-back paper squishy patterns",
+        "Color guide for all 20 scenes and three paper squishies",
+        "Two printable puzzles with a separate answer key"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "What comes in the download?",
+          "a": "Four PDFs provide the US Letter book, the A4 book, a guide with colored scenes and squishies, and the answers to both puzzles."
+        },
+        {
+          "q": "How do I make a paper squishy?",
+          "a": "Print at actual size, color the matching front and back, cover with clear tape, cut out the pieces and tape them together around a little tissue."
+        },
+        {
+          "q": "Do both paper sizes have the same pages?",
+          "a": "Yes. Choose the book that matches the paper in your printer. Both include the same 20 scenes, three paper squishies and two puzzles."
+        }
+      ],
+      "related": [
+        "squishy-coloring",
+        "paper-squishy"
+      ],
       "book": null,
       "site_pages": []
     },
@@ -661,7 +770,9 @@
           "a": "START_HERE.pdf, a zip with the US Letter, A4 and Tablet case files, Hints.pdf, Solution.pdf and Case_Briefing.mp4."
         }
       ],
-      "related": [],
+      "related": [
+        "pink-haunted-house"
+      ],
       "book": null,
       "site_pages": []
     },
@@ -766,6 +877,7 @@
         }
       ],
       "related": [
+        "squishy-bundle",
         "squishy-coloring"
       ],
       "book": null,
@@ -997,6 +1109,439 @@
       "site_pages": []
     },
     {
+      "id": "slime-birthday",
+      "name": "Slime Birthday Party Kit",
+      "title": "Slime Birthday Party Kit with Pick-Your-Slime Decorations",
+      "hook": "Some kids want purple glitter slime. Some will only touch fluffy pink. This kit lets the birthday kid pick: glossy, glitter or fluffy, in pink, purple, blue, teal, green, yellow, orange, red or rainbow. Every piece comes out in that slime, from the drips across the top of the invitation to the little slime buddies on the cupcakes.",
+      "description": "Some kids want purple glitter slime. Some will only touch fluffy pink. This kit lets the birthday kid pick: glossy, glitter or fluffy, in pink, purple, blue, teal, green, yellow, orange, red or rainbow. Every piece comes out in that slime, from the drips across the top of the invitation to the little slime buddies on the cupcakes.\n\nTheir name is drawn in big jelly slime letters on the invitation, the banner, the cake topper and the welcome sign. You don't need Canva or any app. Open the link in START HERE, enter your Etsy order number, type the name and age, pick the slime and print. Change the slime as often as you like before you print.\n\nWhat's in the kit\n- 5 x 7 in invitations, plus a picture of the invitation to send by text\n- Flat thank-you cards to write on the back\n- A name banner with one pennant flag per letter, slime buddy flags, number flags and blank flags\n- A HAPPY BIRTHDAY banner in the same slime\n- A 6 x 4 in cake topper with a matching back\n- About 2.25 in cupcake toppers: six slime buddies and the age\n- 2.5 in favor tags that fit a tub of take-home slime\n- An 8 x 10 in welcome sign with their name\n\nPrefer to write the name by hand? Every piece also comes as a fill-in version in the rainbow glossy slime, in US Letter and A4, so you can print straight away.\n\nHow it works: open START_HERE.pdf from your Etsy downloads, follow the link and enter your Etsy order number (the page needs an internet connection), type the name and age, pick the texture and color, and print at 100% (Actual Size) on white card stock, at home or at a copy shop.\n\nDigital download for personal use. Print as many copies as your party needs. Please do not share or resell the files. Card stock, string, sticks, tape and slime are not included. Colors vary by screen and printer. The slime artwork was generated with AI from Penny Paws Printables prompts and checked by hand, then colored by our own code. These are generic slime designs, not affiliated with any brand. For help, message Penny Paws Printables through your Etsy order.",
+      "collection": "Events & Parties",
+      "price": "7.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4622424672",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/e4b35f74c605-01_listing.jpg",
+          "sha256": "e4b35f74c605fcf4ae28606b1ad7d42873e65616928e9536986721c88e167bed",
+          "bytes": 949644,
+          "alt": "Slime birthday party table with an ELLIE pennant banner, welcome sign, invitation, cake topper, cupcake toppers and favor tags on tubs of slime, all in rainbow glossy slime, with a Pick their slime color strip. Real printables placed into a party photo setting."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/886c6017663a-02_listing.jpg",
+          "sha256": "886c6017663a930f9338e4ffac5740562b5bf1b965461054695f3ba1024f1015",
+          "bytes": 881609,
+          "alt": "Nine cake toppers for Ellie in nine slime looks, from glossy rainbow and fluffy pink to glitter purple and glossy red, under the words Pick their slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/6eaad0062b1c-03_listing.jpg",
+          "sha256": "6eaad0062b1c8073aeba254c99ebc7bd7468afbcc488816657a8154e159e8987",
+          "bytes": 601758,
+          "alt": "The personalization page on a phone with nine slime color swatches and three textures, beside the finished fluffy teal invitation."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/bae117f05e12-04_listing.jpg",
+          "sha256": "bae117f05e12285a9f5b8d3e9f9a8b7b2db64ba80f6b340e24abdd0adef98752",
+          "bytes": 935236,
+          "alt": "The same party table re-made in fluffy teal slime: banner, sign, invitation, toppers and favor tags all changed together."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/ca08c5f16b11-05_listing.jpg",
+          "sha256": "ca08c5f16b110680b0d8ae7ed8cb166238290136ac98fb3cba5d233ed73f24d6",
+          "bytes": 967928,
+          "alt": "Rainbow slime invitation, the invitation picture on a phone and two matching thank-you cards."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/28ae485379b2-06_listing.jpg",
+          "sha256": "28ae485379b27641746847001b900b4b30aef659f6b504a780e638fc7adcd9c7",
+          "bytes": 896118,
+          "alt": "HAPPY BIRTHDAY and ELLIE pennant banners in rainbow slime hung on a mint wall."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/a31d6c624adc-07_listing.jpg",
+          "sha256": "a31d6c624adcb32bf4e673a38617fce60492d52aae3797b0e675f86db16215a1",
+          "bytes": 649112,
+          "alt": "Rainbow slime cake topper reading Happy Birthday Ellie with an age 8 badge, and four slime buddy cupcake toppers."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/2e911fc96394-08_listing.jpg",
+          "sha256": "2e911fc963942b3daf7315b8d3bdb3488b479e8f2cf1778598507cd700139342",
+          "bytes": 840421,
+          "alt": "Pink glitter favor tags and an 8 x 10 welcome sign reading Welcome to Ellie's Slime Party."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/949bd74d02be-09_listing.jpg",
+          "sha256": "949bd74d02be828e503e0ff3618f63ea6b8df8752d57f44fa4dcfd7fa6d439b7",
+          "bytes": 565538,
+          "alt": "Fill-in invitation sheet and a fill-in cake topper page in rainbow glossy slime for writing by hand."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday/2e1adc493c86-10_listing.jpg",
+          "sha256": "2e1adc493c86e97d0d9a8231c3a715ac6f8303d7ff1887101815ef8b72549b7b",
+          "bytes": 621969,
+          "alt": "Everything in the kit in glossy blue: invitation, phone picture, thank-you card, name flag, HAPPY BIRTHDAY flag, cake topper, cupcake topper and favor tags."
+        }
+      ],
+      "features": [
+        "Nine slime colors and three textures, picked after purchase",
+        "The name in jelly slime letters on every named piece",
+        "5 x 7 invitation, phone picture and thank-you cards",
+        "Name banner, HAPPY BIRTHDAY banner and extra flags",
+        "Cake topper with back, cupcake toppers, favor tags and welcome sign",
+        "Fill-in versions in US Letter and A4"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Which paper sizes are included?",
+          "a": "US Letter and A4 are included. Print the sheets at Actual Size."
+        },
+        {
+          "q": "Can I pick the slime after I buy?",
+          "a": "Yes. The page lets you pick the texture and color and change them as often as you like before you print."
+        },
+        {
+          "q": "Can I use the files without personalizing?",
+          "a": "Yes. Open the included fill-in PDFs and use only the sheets you want."
+        },
+        {
+          "q": "Do I need Canva or an app?",
+          "a": "No. Open the link in START_HERE in any web browser and enter your Etsy order number."
+        }
+      ],
+      "related": [
+        "slime-birthday-invitation",
+        "slime-birthday-banner",
+        "slime-birthday-toppers"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
+      "id": "slime-birthday-banner",
+      "name": "Slime Birthday Banner",
+      "title": "Slime Birthday Name Banner and Happy Birthday Banner",
+      "hook": "Their name, one slime-dripping pennant flag per letter, in the slime they pick. Add slime buddy flags, the age and a HAPPY BIRTHDAY banner in the same slime, and hang it over the slime-making table.",
+      "description": "Their name, one slime-dripping pennant flag per letter, in the slime they pick. Add slime buddy flags, the age and a HAPPY BIRTHDAY banner in the same slime, and hang it over the slime-making table.\n\nType the name and age and pick the slime on our page: glossy, glitter or fluffy, in nine colors including rainbow. The name can be up to 16 characters. Each flag is 5 x 7 inches, two to a sheet; cut on the outline, punch the two marked holes and thread on string.\n\nFill-in extras in rainbow glossy slime are included in US Letter and A4: HAPPY BIRTHDAY flags, slime buddy flags, number flags and blank flags for anything else.\n\nHow it works: open START_HERE.pdf from your Etsy downloads, follow the link and enter your Etsy order number (the page needs an internet connection), type the name and age, pick the texture and color, and print at 100% (Actual Size) on white card stock, at home or at a copy shop.\n\nDigital download for personal use. Print as many copies as your party needs. Please do not share or resell the files. Card stock, string, sticks, tape and slime are not included. Colors vary by screen and printer. The slime artwork was generated with AI from Penny Paws Printables prompts and checked by hand, then colored by our own code. These are generic slime designs, not affiliated with any brand. For help, message Penny Paws Printables through your Etsy order.",
+      "collection": "Events & Parties",
+      "price": "2.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4622424904",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/ed25f445854e-01_listing.jpg",
+          "sha256": "ed25f445854e1eea2dfc8221f76fde2d20be5857b8a9cbd0f68c3b3defa09e52",
+          "bytes": 894213,
+          "alt": "HAPPY BIRTHDAY and ELLIE pennant banners in rainbow slime hung on a mint wall, with a Pick their slime color strip."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/f3cde847503f-02_listing.jpg",
+          "sha256": "f3cde847503f1c896dcd155f00a8da0cb77c48d728878299bfc8876309daa430",
+          "bytes": 573793,
+          "alt": "Nine banner flags with the letter E in nine slime looks under the words Pick their slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/2f04e20356fe-03_listing.jpg",
+          "sha256": "2f04e20356feead5f310411071c97c841f44c98d67de39e61eccada27f208005",
+          "bytes": 535147,
+          "alt": "The personalization page on a phone beside a finished banner flag."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/13d74e41d810-04_listing.jpg",
+          "sha256": "13d74e41d810426f9b18994f8bf427b69ba1a1bd52963b1be4dc5d4bced0ad2b",
+          "bytes": 856634,
+          "alt": "The same three banners re-made in fluffy teal slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/9b29133e664e-05_listing.jpg",
+          "sha256": "9b29133e664e109741db22af0937d3f641a85b053abe8557b29beb9389709f5e",
+          "bytes": 630217,
+          "alt": "Five glitter blue flags spelling ELLIE on a string."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/a9ee867429db-06_listing.jpg",
+          "sha256": "a9ee867429dbf4241bb5789f87d3968cb37bf62248b911a8c219a640f6d3e85d",
+          "bytes": 542350,
+          "alt": "HAPPY BIRTHDAY spelled across thirteen rainbow slime flags."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/8f2bedb4cf5c-07_listing.jpg",
+          "sha256": "8f2bedb4cf5c2b93f4b854273d05817652aa84b2e80fdeb44e90180c803a8dce",
+          "bytes": 540395,
+          "alt": "Fill-in slime buddy flags and number flags in rainbow glossy."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/dcdab33849dd-08_listing.jpg",
+          "sha256": "dcdab33849dd60eb6a00d0ef315b2f95f6a85635d13f202de0bec259802eba49",
+          "bytes": 485087,
+          "alt": "A sheet of blank rainbow slime flags for handwritten letters."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/606b62f365a2-09_listing.jpg",
+          "sha256": "606b62f365a2639e0e9d18b2f80cfba37f57c0eac2105f1463077ab82a3c5ff7",
+          "bytes": 506540,
+          "alt": "Three fluffy purple flags showing the outline and marked holes for stringing."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-banner/78a95c3928fa-10_listing.jpg",
+          "sha256": "78a95c3928fa7368499f7ac9c620b902c84df7acacab329f9db0d9b60df16dc4",
+          "bytes": 545416,
+          "alt": "What you get: name flags, a HAPPY BIRTHDAY flag, slime buddy flags, number flags and blank flags."
+        }
+      ],
+      "features": [
+        "Nine slime colors and three textures, picked after purchase",
+        "One 5 x 7 inch pennant flag per character",
+        "A HAPPY BIRTHDAY banner in the same slime",
+        "Slime buddy, number and blank fill-in flags",
+        "Two flags per sheet, US Letter and A4"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Which paper sizes are included?",
+          "a": "US Letter and A4 are included. Print the sheets at Actual Size."
+        },
+        {
+          "q": "Can I pick the slime after I buy?",
+          "a": "Yes. The page lets you pick the texture and color and change them as often as you like before you print."
+        },
+        {
+          "q": "Can I use the files without personalizing?",
+          "a": "Yes. Open the included fill-in PDFs and use only the sheets you want."
+        },
+        {
+          "q": "Do I need Canva or an app?",
+          "a": "No. Open the link in START_HERE in any web browser and enter your Etsy order number."
+        }
+      ],
+      "related": [
+        "slime-birthday",
+        "slime-birthday-invitation",
+        "slime-birthday-toppers"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
+      "id": "slime-birthday-invitation",
+      "name": "Slime Birthday Invitation",
+      "title": "Slime Birthday Invitation and Thank-You Cards, Pick Your Slime",
+      "hook": "Pick their slime, and the invitation drips with it: glossy, glitter or fluffy, in nine colors including rainbow. Their name goes on in big jelly slime letters, and you can print 5 x 7 cards or save a picture of the invitation to send by text. Matching thank-you cards are included.",
+      "description": "Pick their slime, and the invitation drips with it: glossy, glitter or fluffy, in nine colors including rainbow. Their name goes on in big jelly slime letters, and you can print 5 x 7 cards or save a picture of the invitation to send by text. Matching thank-you cards are included.\n\nType the name and age, add the date, time, place and RSVP, and pick the slime on our page: no Canva and nothing to install. Each sheet prints two 5 x 7 in invitations; thank-you cards print four to a sheet with room for your note on the back.\n\nPrefer to write the details by hand? Fill-in invitations and thank-you cards in rainbow glossy slime are included in US Letter and A4.\n\nHow it works: open START_HERE.pdf from your Etsy downloads, follow the link and enter your Etsy order number (the page needs an internet connection), type the name and age, pick the texture and color, and print at 100% (Actual Size) on white card stock, at home or at a copy shop.\n\nDigital download for personal use. Print as many copies as your party needs. Please do not share or resell the files. Card stock, string, sticks, tape and slime are not included. Colors vary by screen and printer. The slime artwork was generated with AI from Penny Paws Printables prompts and checked by hand, then colored by our own code. These are generic slime designs, not affiliated with any brand. For help, message Penny Paws Printables through your Etsy order.",
+      "collection": "Events & Parties",
+      "price": "3.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4622424814",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/2190ce2a4558-01_listing.jpg",
+          "sha256": "2190ce2a45580d59ecaf3dc0f5b394d5aeffafe6dfd3aa1b28951b8abcd0eff5",
+          "bytes": 939023,
+          "alt": "Rainbow slime invitation for Ellie turning 8 standing in a holder, the invitation picture on a phone and two matching thank-you cards, with a Pick their slime color strip."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/f6cde414ddbc-02_listing.jpg",
+          "sha256": "f6cde414ddbce895f839f56f849237647bb7b8c826fb38d21d3b90003c38b0f9",
+          "bytes": 752196,
+          "alt": "Nine slime invitations for Ellie in nine looks, glossy rainbow to glossy red, under the words Pick their slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/8e194946e097-03_listing.jpg",
+          "sha256": "8e194946e09716da333c47ee8754bedb9c389b30a7ac51acfa722c292f96ada7",
+          "bytes": 606162,
+          "alt": "The personalization page on a phone beside the finished fluffy teal invitation."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/26ae2f1dc76a-04_listing.jpg",
+          "sha256": "26ae2f1dc76a097714aced79177943d3543eb70e3046786a90557d05103e901d",
+          "bytes": 961074,
+          "alt": "The same invitation set re-made in fluffy teal slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/a4041ed39d78-05_listing.jpg",
+          "sha256": "a4041ed39d78f3d720dcd2e117a75c00a39378928db107679f3b47fb3c5ac95f",
+          "bytes": 525784,
+          "alt": "The invitation picture in glitter purple on a phone, ready to send by text."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/7acc66137b09-06_listing.jpg",
+          "sha256": "7acc66137b09aec989c600e103f6fe25c8939e00bef75ce0b5476399949d605a",
+          "bytes": 697883,
+          "alt": "A print sheet with two 5 x 7 rainbow slime invitations and thin cut lines."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/08af796ead39-07_listing.jpg",
+          "sha256": "08af796ead39c8bdd2703645dc7fc13b8c89b7eeed4acf3557800e923bedeb3d",
+          "bytes": 630440,
+          "alt": "Fluffy pink thank-you cards, four on a sheet and one cut out."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/1048a010e4d9-08_listing.jpg",
+          "sha256": "1048a010e4d90abccd6363d5410c702f78b3f624d410dbb493cedd5ecf4d9fd8",
+          "bytes": 689186,
+          "alt": "The fill-in invitation sheet in rainbow glossy slime for writing the details by hand."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/1b4173ca9995-09_listing.jpg",
+          "sha256": "1b4173ca9995c1f06e1f59bb5dfcb6540152aaaaa28bee2cbbb19292fa49ed56",
+          "bytes": 470704,
+          "alt": "Close views of the name Ellie in rainbow, glitter orange and fluffy teal slime letters."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-invitation/ff7d0fc289db-10_listing.jpg",
+          "sha256": "ff7d0fc289dbaf8d33e26eb8042c5fd372f2ae66bd934ea59e54d2c7e39bd2e6",
+          "bytes": 577944,
+          "alt": "What you get in glossy green: the 5 x 7 invitation, the phone picture and the thank-you card."
+        }
+      ],
+      "features": [
+        "Nine slime colors and three textures, picked after purchase",
+        "Two 5 x 7 inch invitations per sheet",
+        "A picture of the invitation for phone messages",
+        "Matching flat thank-you cards, four per sheet",
+        "Fill-in versions in US Letter and A4"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Which paper sizes are included?",
+          "a": "US Letter and A4 are included. Print the sheets at Actual Size."
+        },
+        {
+          "q": "Can I pick the slime after I buy?",
+          "a": "Yes. The page lets you pick the texture and color and change them as often as you like before you print."
+        },
+        {
+          "q": "Can I use the files without personalizing?",
+          "a": "Yes. Open the included fill-in PDFs and use only the sheets you want."
+        },
+        {
+          "q": "Do I need Canva or an app?",
+          "a": "No. Open the link in START_HERE in any web browser and enter your Etsy order number."
+        }
+      ],
+      "related": [
+        "slime-birthday",
+        "slime-birthday-banner",
+        "slime-birthday-toppers"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
+      "id": "slime-birthday-toppers",
+      "name": "Slime Birthday Cake and Cupcake Toppers",
+      "title": "Slime Birthday Cake Topper and Cupcake Toppers, Pick Your Slime",
+      "hook": "A slime puddle cake topper with their name and age, and cupcake toppers covered in slime buddies, all in the slime they pick. Glossy, glitter or fluffy, nine colors.",
+      "description": "A slime puddle cake topper with their name and age, and cupcake toppers covered in slime buddies, all in the slime they pick. Glossy, glitter or fluffy, nine colors.\n\nType the name and age and pick the slime on our page: no Canva and nothing to install. The cake topper is about 6 inches wide, with a back cut as its mirror image so the two line up around one or two sticks. The cupcake toppers, about 2.25 inch rounded squares, show six slime buddies and the age.\n\nFill-in versions in rainbow glossy slime are included in US Letter and A4: cake toppers for ages 1 to 12 plus a blank one, and cupcake sheets.\n\nHow it works: open START_HERE.pdf from your Etsy downloads, follow the link and enter your Etsy order number (the page needs an internet connection), type the name and age, pick the texture and color, and print at 100% (Actual Size) on white card stock, at home or at a copy shop.\n\nDigital download for personal use. Print as many copies as your party needs. Please do not share or resell the files. Card stock, string, sticks, tape and slime are not included. Colors vary by screen and printer. The slime artwork was generated with AI from Penny Paws Printables prompts and checked by hand, then colored by our own code. These are generic slime designs, not affiliated with any brand. For help, message Penny Paws Printables through your Etsy order.",
+      "collection": "Events & Parties",
+      "price": "1.99",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4622424986",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/00bbeecbcd30-01_listing.jpg",
+          "sha256": "00bbeecbcd30cc2f1d1dc265954922ba87a5d729b5ab5706a7cca3c273bb4a25",
+          "bytes": 645687,
+          "alt": "Rainbow slime cake topper reading Happy Birthday Ellie with an 8 badge on a drip cake, and four slime buddy cupcake toppers, with a Pick their slime color strip."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/886c6017663a-02_listing.jpg",
+          "sha256": "886c6017663a930f9338e4ffac5740562b5bf1b965461054695f3ba1024f1015",
+          "bytes": 881609,
+          "alt": "Nine cake toppers for Ellie in nine slime looks under the words Pick their slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/f10b7d26d234-03_listing.jpg",
+          "sha256": "f10b7d26d234ac8647d592b854c481da2cff435728c9cc5546e123574348f3e4",
+          "bytes": 484090,
+          "alt": "The personalization page on a phone beside the finished cake topper."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/403e2772421c-04_listing.jpg",
+          "sha256": "403e2772421c72b1a10a9c070040d24d79781591b4953fcb1278444891658681",
+          "bytes": 646587,
+          "alt": "The same cake topper and cupcake toppers re-made in fluffy teal slime."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/739663d4e824-05_listing.jpg",
+          "sha256": "739663d4e82429b250a4ded6d4b72d390c56ccace500881260ebd1715d49b0c4",
+          "bytes": 623455,
+          "alt": "Pink glitter cake topper front and its matching back."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/3f2dfe433717-06_listing.jpg",
+          "sha256": "3f2dfe433717296dbb517f38871d8d1f98566a7af5e658c8c953d094155acddf",
+          "bytes": 459217,
+          "alt": "Seven glossy teal cupcake toppers: six slime buddies and the age 8."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/71b447efbe90-07_listing.jpg",
+          "sha256": "71b447efbe90c0499dcde6fb19084b90f24bcf15eb7c4f97ce5efd81e06ab075",
+          "bytes": 523185,
+          "alt": "Fill-in cake toppers for ages 7 and 9 and a blank one, in rainbow glossy."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/08f402c72e0a-08_listing.jpg",
+          "sha256": "08f402c72e0a07a0fe5be3ca95958854aad83c55e8be9ed3522fe52b4c7d0847",
+          "bytes": 567729,
+          "alt": "Two cupcake topper sheets with twelve toppers each."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/da4eafb8dd30-09_listing.jpg",
+          "sha256": "da4eafb8dd3002f2a630849ef160a333d3076c3716bca7217841b35f4128e796",
+          "bytes": 460077,
+          "alt": "Fluffy orange cake topper front and back with a wooden stick, showing how they glue together."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/slime-birthday-toppers/b87e6af30909-10_listing.jpg",
+          "sha256": "b87e6af30909b70e34ad36d51be6fc8b8a73969abb0d013a81baaaa845e610c9",
+          "bytes": 483070,
+          "alt": "What you get in glossy purple: cake topper, matching back, cupcake topper and the fill-in age toppers."
+        }
+      ],
+      "features": [
+        "Nine slime colors and three textures, picked after purchase",
+        "A 6 inch cake topper with a matching back",
+        "About 2.25 inch cupcake toppers: six slime buddies and the age",
+        "Fill-in cake toppers for ages 1 to 12 and a blank one",
+        "US Letter and A4"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "faq": [
+        {
+          "q": "Which paper sizes are included?",
+          "a": "US Letter and A4 are included. Print the sheets at Actual Size."
+        },
+        {
+          "q": "Can I pick the slime after I buy?",
+          "a": "Yes. The page lets you pick the texture and color and change them as often as you like before you print."
+        },
+        {
+          "q": "Can I use the files without personalizing?",
+          "a": "Yes. Open the included fill-in PDFs and use only the sheets you want."
+        },
+        {
+          "q": "Do I need Canva or an app?",
+          "a": "No. Open the link in START_HERE in any web browser and enter your Etsy order number."
+        }
+      ],
+      "related": [
+        "slime-birthday",
+        "slime-birthday-invitation",
+        "slime-birthday-banner"
+      ],
+      "book": null,
+      "site_pages": []
+    },
+    {
       "id": "squishy-birthday",
       "name": "Squishy Birthday Party Kit",
       "title": "Personalized Squishy Birthday Party Kit",
@@ -1093,8 +1638,9 @@
         }
       ],
       "related": [
-        "paper-squishy",
-        "squishy-coloring"
+        "squishy-birthday-invitation",
+        "squishy-birthday-banner",
+        "squishy-birthday-toppers"
       ],
       "book": null,
       "site_pages": []
@@ -1196,7 +1742,9 @@
         }
       ],
       "related": [
-        "squishy-birthday"
+        "squishy-birthday",
+        "squishy-birthday-invitation",
+        "squishy-birthday-toppers"
       ],
       "book": null,
       "site_pages": []
@@ -1298,7 +1846,9 @@
         }
       ],
       "related": [
-        "squishy-birthday"
+        "squishy-birthday",
+        "squishy-birthday-banner",
+        "squishy-birthday-toppers"
       ],
       "book": null,
       "site_pages": []
@@ -1400,7 +1950,9 @@
         }
       ],
       "related": [
-        "squishy-birthday"
+        "squishy-birthday",
+        "squishy-birthday-invitation",
+        "squishy-birthday-banner"
       ],
       "book": null,
       "site_pages": []
@@ -1612,6 +2164,7 @@
         }
       ],
       "related": [
+        "squishy-bundle",
         "squishy-coloring",
         "paper-squishy"
       ],
@@ -1736,7 +2289,11 @@
           "a": "Scissors, clear tape and stuffing such as tissue, plastic bags or poly-fill."
         }
       ],
-      "related": [],
+      "related": [
+        "squishy-bundle",
+        "paper-squishy",
+        "squishy-christmas"
+      ],
       "book": "squishy-coloring",
       "site_pages": [
         {
