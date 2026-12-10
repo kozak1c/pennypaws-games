@@ -488,11 +488,11 @@ const bopWords = {
   parts: [
     {
       title: 'Fill a row and the squishies pop',
-      text: 'Drag pieces onto the board. A full row or column puffs up and pops, one note at a time, into a happy little song.',
+      text: 'Drag pieces onto the board. A full row or column puffs up and pops, one note at a time, into a happy little song. Fill your buddy’s power ring and they pounce, hop or send a rainbow wave across the board.',
     },
     {
-      title: 'Give your buddy a superpower',
-      text: 'Kitty, Bunny, Froggy, Panda and Uni each have their own. Fill the power ring, tap it, and watch your buddy pounce, hop or send a rainbow wave across the board.',
+      title: 'Climb the Toy Tower',
+      text: 'Every floor of the tower is a puzzle with a twist: presents hide a piece’s shape, frost freezes your pieces and wet paint wanders the board. Pick a toy charm in the lift that bends the rules, cheer up the grump in the attic, and win a trophy cup with every buddy.',
     },
     {
       title: 'Play together',
@@ -502,7 +502,7 @@ const bopWords = {
   grownUps: [
     {
       term: 'Ads',
-      text: 'Never during a game. There’s a short ad break between games now and then, and watching a video for a bonus is always a choice.',
+      text: 'Never in the middle of play. A short ad break can show when a game starts or is picked back up, and watching a video for a bonus is always a choice.',
     },
     {
       term: 'Purchases',
