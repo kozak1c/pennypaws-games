@@ -113,6 +113,22 @@
         {
           "kind": "consumable",
           "price_usd": "0.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "2.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "4.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "4.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "3.99"
         }
       ],
       "play_url": "https://play.google.com/store/apps/details?id=com.pennypawsgames.plushhour",
@@ -128,7 +144,7 @@
         "looks_per_room": 3,
         "merge_chains": 8,
         "plush_hour_minutes": 5,
-        "purchases": 6,
+        "purchases": 10,
         "restorable_spots": 54,
         "rooms": 6,
         "save_slots": 3,
@@ -169,6 +185,8 @@
         "board_size": 8,
         "boss_level_count": 5,
         "buddy_count": 20,
+        "charm_combo_count": 1,
+        "charm_count": 12,
         "cozy_music_track_count": 6,
         "level_files_total": 65,
         "piece_shape_count": 41,
@@ -178,15 +196,19 @@
           "cozy",
           "daily_puzzle",
           "play_together",
-          "playground"
+          "playground",
+          "toy_tower"
         ],
-        "power_count": 21,
+        "power_count": 22,
         "rare_collection_size": 60,
         "rarity_tier_count": 4,
         "scene_count": 7,
-        "shop_item_count": 51,
+        "shop_item_count": 55,
         "squishy_kind_count": 15,
         "sticker_count": 24,
+        "tower_count": 4,
+        "tower_floor_count": 6,
+        "tower_floors_per_climb": 5,
         "tray_size": 3,
         "unlockable_squishy_count": 6,
         "world_count": 5
