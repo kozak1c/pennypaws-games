@@ -113,6 +113,22 @@
         {
           "kind": "consumable",
           "price_usd": "0.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "2.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "4.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "4.99"
+        },
+        {
+          "kind": "consumable",
+          "price_usd": "3.99"
         }
       ],
       "play_url": "https://play.google.com/store/apps/details?id=com.pennypawsgames.plushhour",
@@ -128,7 +144,7 @@
         "looks_per_room": 3,
         "merge_chains": 8,
         "plush_hour_minutes": 5,
-        "purchases": 6,
+        "purchases": 10,
         "restorable_spots": 54,
         "rooms": 6,
         "save_slots": 3,
