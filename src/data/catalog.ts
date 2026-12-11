@@ -488,11 +488,11 @@ const bopWords = {
   parts: [
     {
       title: 'Fill a row and the squishies pop',
-      text: 'Drag pieces onto the board. A full row or column puffs up and pops, one note at a time, into a happy little song. Fill your buddy’s power ring and they pounce, hop or send a rainbow wave across the board.',
+      text: 'Drag pieces onto the board. A full row or column puffs up and pops, one note at a time, into a happy little song.',
     },
     {
-      title: 'Climb the Toy Tower',
-      text: 'Every floor of the tower is a puzzle with a twist: presents hide a piece’s shape, frost freezes your pieces and wet paint wanders the board. Pick a toy charm in the lift that bends the rules, cheer up the grump in the attic, and win a trophy cup with every buddy.',
+      title: 'Give your buddy a superpower',
+      text: 'Kitty, Bunny, Froggy, Panda and Uni each have their own. Fill the power ring, tap it, and watch your buddy pounce, hop or send a rainbow wave across the board.',
     },
     {
       title: 'Play together',
