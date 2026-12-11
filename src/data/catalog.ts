@@ -480,8 +480,9 @@ const bopWords = {
   promise: 'Free to play. No sign-in. Ads never interrupt a game.',
   shots: [
     shot('01_superpower', 'A rainbow wave clearing the board', 'Fill a row and it pops into a song'),
-    shot('03_collection', 'The collection of rare squishies', 'Find all {rare_collection_size} rare squishies'),
-    shot('04_adventure', 'An Adventure mode puzzle', 'Solve {adventure_level_count} Adventure puzzles'),
+    shot('03_rare', 'A new rare squishy found: Galaxy Uni', 'Find all {rare_collection_size} rare squishies'),
+    shot('04_tower', 'Picking a Toy Tower to climb: Wooden, Silver, Gold or Rainbow', 'Climb the Toy Towers, floor by floor'),
+    shot('05_adventure', 'The Adventure map of puzzles', 'Solve {adventure_level_count} Adventure puzzles'),
     shot('07_playground', 'The Squishy Playground', 'Or just squeeze them in the Playground'),
     shot('06_scenes', 'Cozy places to play', 'Pick a cozy place to play'),
   ],
@@ -502,7 +503,7 @@ const bopWords = {
   grownUps: [
     {
       term: 'Ads',
-      text: 'Never during a game. There’s a short ad break between games now and then, and watching a video for a bonus is always a choice.',
+      text: 'Never in the middle of play. A short ad break can show when a game starts or is picked back up, and watching a video for a bonus is always a choice.',
     },
     {
       term: 'Purchases',
