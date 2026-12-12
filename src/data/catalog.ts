@@ -479,7 +479,7 @@ const bopWords = {
   pitch: 'Every block is a squishy plush friend, and they can’t wait to pop.',
   promise: 'Free to play. No sign-in. Ads never interrupt a game.',
   shots: [
-    shot('01_superpower', 'A rainbow wave clearing the board', 'Fill a row and it pops into a song'),
+    shot('01_superpower', 'A rainbow wave clearing the board', 'Pop rows to power up your buddy'),
     shot('03_rare', 'A new rare squishy found: Galaxy Uni', 'Find all {rare_collection_size} rare squishies'),
     shot('04_tower', 'Picking a Toy Tower to climb: Wooden, Silver, Gold or Rainbow', 'Climb the Toy Towers, floor by floor'),
     shot('05_adventure', 'The Adventure map of puzzles', 'Solve {adventure_level_count} Adventure puzzles'),
@@ -489,7 +489,7 @@ const bopWords = {
   parts: [
     {
       title: 'Fill a row and the squishies pop',
-      text: 'Drag pieces onto the board. A full row or column puffs up and pops, one note at a time, into a happy little song.',
+      text: 'Drag a piece into the gap to finish a row or column. See those frogs cuddled together? Pop one and the whole group goes with it!',
     },
     {
       title: 'Give your buddy a superpower',
