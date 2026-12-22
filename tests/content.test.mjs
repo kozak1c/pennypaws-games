@@ -29,8 +29,8 @@ const publicFiles = readPublicFiles().files;
 // declares the site icon (outside <main>, so the game policy words did not change).
 const PRIVACY_PAGES = {
   "squishy-bop/privacy/index.html": "ff654e556ef09f53af3f1ba50d9266fd9066dfe6edf07b54ce445f95a4f6d464",
-  "plush-hour/privacy/index.html": "7da853977e4e3e9bc3119cd1661371668d6f98dbaa0e5b3fae68a8beb8c21189",
-  "plush-hour/terms/index.html": "8a69ed4726190b759b4898a60c518b42691ea3296e55b2facf7a1c4cc1fe1ae3",
+  "plush-hour/privacy/index.html": "c7b9db5e1d0f1749ffad1304ed1842810fb3ec053de1d8474e3cac1eb888086e",
+  "plush-hour/terms/index.html": "e5864080750a394ee78150f62ff909776782f58507d535f588d8f483a6848fcb",
   "giggle-bomb/privacy/index.html": "0cb5e0a76c0763d2201c9018a9f8a98899ce64a80a78723998ea4c15961ee85c",
   "privacy/index.html": "d29cd709c95137e14135a592e641cb527c9540c94505e7f09e89a7ca3bc09536",
   "terms/index.html": "f59f115c2c288f88c8de0f2fbac47de21a063f259394e8c2d1f043625a3e53f4",
@@ -53,8 +53,8 @@ for (const [file, pin] of Object.entries(PRIVACY_PAGES)) {
 // to these needs the privacy review of the words themselves.
 const POLICY_WORDS = {
   "squishy-bop/privacy/index.html": "d1a810d37131ebcb984dfd394fabcb39b617501e79f507441dc381229ed45251",
-  "plush-hour/privacy/index.html": "f80b4975d09c887d49ec464730449c3ee54736c2a9c74b6e776ece125b3a01a2",
-  "plush-hour/terms/index.html": "55a8fd207ba0b72b8654b889da30e9c11f64acd6be13662ee26dafb2e467e604",
+  "plush-hour/privacy/index.html": "df7d19972d813b636e057ec776563e33f177c95282ab1781b2a5df0cee5c8c3e",
+  "plush-hour/terms/index.html": "3df1dadb03f73ed839a0cb0e790dbfa919f7b57d10c1c53f5a0db319d6c63fd5",
   "giggle-bomb/privacy/index.html": "e914a3db233edfcc53a79259ca080c650bf9ec26deadf4e9d75d5a3fe5289b42",
   "privacy/index.html": "a62f427fd71f1a8df6fca1d389cf04a6a0c328b71b32fb4f1165def101763ea9",
   "terms/index.html": "abb9eee06e8d4c7083d5386f9ca438d8d049d08c99bf23ae084b3c691fc4b69c",
