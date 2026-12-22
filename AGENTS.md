@@ -35,9 +35,10 @@ load nothing from another origin: no outside script, style, font, image, clip or
 
 ## How a change goes live
 
-1. Branch from `staging` and open a pull request **into `staging`**, as a draft while you
-   work. Marking it ready starts the `ci` check and gives it a preview address.
-2. Run `npm run check` and `npm run walk` before the first push, so `ci` runs once.
+1. Branch from `staging` and push the branch while you work, with no pull request.
+2. Run `npm run check` and `npm run walk`, then open the pull request **into `staging`**,
+   ready for review (never a draft). Opening it starts the `ci` check and gives it a preview
+   address.
 3. When `ci` is green, merge it into `staging` (Corey's agents: `/ship pennypaws-games <PR>`).
    Staging deploys itself and posts the commit status `staging/smoke`. A red staging is your
    next job, before anything else merges.
