@@ -16,7 +16,10 @@ const sha256 = (file) => createHash("sha256").update(readFileSync(file)).digest(
 const publicFiles = readPublicFiles().files;
 
 // page (its path inside public/ and dist/) -> SHA-256 of its bytes. Update a pin only together
-// with the reviewed change. Last changed 2026-11-27 (MERGE-080): Plush Hour's terms of use added (the game's Settings
+// with the reviewed change. Last changed 2026-12-22 (SQUISH-104): the Squishy Bop and Giggle Bomb policies gain a
+// written data retention policy (16 CFR 312.10), Google Play's age-range check, and the exact identifiers and internal
+// operations of the ad software; Squishy Bop also says when ad breaks show, after the independent review. Before that,
+// 2026-11-27 (MERGE-080): Plush Hour's terms of use added (the game's Settings
 // links them), and the Plush Hour policy describes Android's backup and the optional reminders, after the independent
 // review. Before that, 2026-11-20 (SQUISH-070): the Squishy Bop policy gains a section for
 // players in the EEA, the UK and Switzerland (limited ads, legal bases, rights, transfers, representatives) and a
@@ -25,10 +28,10 @@ const publicFiles = readPublicFiles().files;
 // (PAWS-045): the website's own privacy policy and terms of use added; every policy page also
 // declares the site icon (outside <main>, so the game policy words did not change).
 const PRIVACY_PAGES = {
-  "squishy-bop/privacy/index.html": "d319ce96e13b11c02172d320ae9e066ce8bea463dae713d9ff16331f7918a889",
+  "squishy-bop/privacy/index.html": "ff654e556ef09f53af3f1ba50d9266fd9066dfe6edf07b54ce445f95a4f6d464",
   "plush-hour/privacy/index.html": "7da853977e4e3e9bc3119cd1661371668d6f98dbaa0e5b3fae68a8beb8c21189",
   "plush-hour/terms/index.html": "8a69ed4726190b759b4898a60c518b42691ea3296e55b2facf7a1c4cc1fe1ae3",
-  "giggle-bomb/privacy/index.html": "d34d064c7d364fcb994f4d535582077f7f0995382a2a886e69cd78e9f56a7f85",
+  "giggle-bomb/privacy/index.html": "0cb5e0a76c0763d2201c9018a9f8a98899ce64a80a78723998ea4c15961ee85c",
   "privacy/index.html": "d29cd709c95137e14135a592e641cb527c9540c94505e7f09e89a7ca3bc09536",
   "terms/index.html": "f59f115c2c288f88c8de0f2fbac47de21a063f259394e8c2d1f043625a3e53f4",
 };
@@ -49,10 +52,10 @@ for (const [file, pin] of Object.entries(PRIVACY_PAGES)) {
 // the site links or styling around a policy moves the page pin above but not this one; a change
 // to these needs the privacy review of the words themselves.
 const POLICY_WORDS = {
-  "squishy-bop/privacy/index.html": "3b4910704b8dd5c4d157457d87555de67717e88b13c203e0eeb44736b0c66e5f",
+  "squishy-bop/privacy/index.html": "d1a810d37131ebcb984dfd394fabcb39b617501e79f507441dc381229ed45251",
   "plush-hour/privacy/index.html": "f80b4975d09c887d49ec464730449c3ee54736c2a9c74b6e776ece125b3a01a2",
   "plush-hour/terms/index.html": "55a8fd207ba0b72b8654b889da30e9c11f64acd6be13662ee26dafb2e467e604",
-  "giggle-bomb/privacy/index.html": "e2ccd952578780e7ac69a8f86c21052d474731d5c7f60c2cf0a42eb38bd2ecc4",
+  "giggle-bomb/privacy/index.html": "e914a3db233edfcc53a79259ca080c650bf9ec26deadf4e9d75d5a3fe5289b42",
   "privacy/index.html": "a62f427fd71f1a8df6fca1d389cf04a6a0c328b71b32fb4f1165def101763ea9",
   "terms/index.html": "abb9eee06e8d4c7083d5386f9ca438d8d049d08c99bf23ae084b3c691fc4b69c",
 };
