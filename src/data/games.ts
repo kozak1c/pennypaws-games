@@ -77,7 +77,7 @@ export interface SoonGame extends GameCard {
 export const bopPlayed: Played = {
   clip: clip('squishy-bop'),
   poster: img('squishy-bop/play-poster.png'),
-  label: 'Squishy Bop! being played: a piece is dragged from the tray onto the board, two rows of squishies fill and pop, and a sticker is won',
+  label: 'Squishy Bop! being played: a finger squeezes the squishies one after another, then a piece fills two rows and they pop',
   caption: squishyBop.shots[0].caption,
   shots: squishyBop.shots.slice(1),
 };
