@@ -16,7 +16,9 @@ const sha256 = (file) => createHash("sha256").update(readFileSync(file)).digest(
 const publicFiles = readPublicFiles().files;
 
 // page (its path inside public/ and dist/) -> SHA-256 of its bytes. Update a pin only together
-// with the reviewed change. Last changed 2026-12-22 (SQUISH-104): the Squishy Bop and Giggle Bomb policies gain a
+// with the reviewed change. Last changed 2026-12-24 (SQUISH-185): the Squishy Bop policy says what sits behind the
+// grown-up check, where Wipe progress is and what it keeps, and what the device saves, as of version 3.0, after the
+// independent review. Before that, 2026-12-22 (SQUISH-104): the Squishy Bop and Giggle Bomb policies gain a
 // written data retention policy (16 CFR 312.10), Google Play's age-range check, and the exact identifiers and internal
 // operations of the ad software; Squishy Bop also says when ad breaks show, after the independent review. Before that,
 // 2026-11-27 (MERGE-080): Plush Hour's terms of use added (the game's Settings
@@ -28,7 +30,7 @@ const publicFiles = readPublicFiles().files;
 // (PAWS-045): the website's own privacy policy and terms of use added; every policy page also
 // declares the site icon (outside <main>, so the game policy words did not change).
 const PRIVACY_PAGES = {
-  "squishy-bop/privacy/index.html": "ff654e556ef09f53af3f1ba50d9266fd9066dfe6edf07b54ce445f95a4f6d464",
+  "squishy-bop/privacy/index.html": "6ed635eae6406494c9bec1b8fd54718eef5ebbaa509064b99e5a7c1fe108eba9",
   "plush-hour/privacy/index.html": "09df195ee1d58cfeed417d992c0d60e01e5b93bdf10c4579491a6d0bdb93c5a0",
   "plush-hour/terms/index.html": "b494944c0bce007fb8af0fc6fdcc596cc522daa95d2623f2464daeb517ca4473",
   "giggle-bomb/privacy/index.html": "0cb5e0a76c0763d2201c9018a9f8a98899ce64a80a78723998ea4c15961ee85c",
@@ -52,7 +54,7 @@ for (const [file, pin] of Object.entries(PRIVACY_PAGES)) {
 // the site links or styling around a policy moves the page pin above but not this one; a change
 // to these needs the privacy review of the words themselves.
 const POLICY_WORDS = {
-  "squishy-bop/privacy/index.html": "d1a810d37131ebcb984dfd394fabcb39b617501e79f507441dc381229ed45251",
+  "squishy-bop/privacy/index.html": "20d0f50ea30c2ad51dc181fefd98f227ea3d61e59ad91da9f5165fc0ebcd17bf",
   "plush-hour/privacy/index.html": "d4062a134ae8e6f8e93dc64e18b4e95bee5e3780fc862bb72f6e1615bb6d7df9",
   "plush-hour/terms/index.html": "c7eab497d0b178356132d2eda16f984186c722d7c3d197fee850e284d66fc436",
   "giggle-bomb/privacy/index.html": "e914a3db233edfcc53a79259ca080c650bf9ec26deadf4e9d75d5a3fe5289b42",
