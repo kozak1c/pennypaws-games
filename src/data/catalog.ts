@@ -476,24 +476,24 @@ const shot = (file: string, alt: string, caption: string) => ({
 
 const bop = feedGame('squishy-bop');
 const bopWords = {
-  pitch: 'Every block is a squishy plush friend, and they can’t wait to pop.',
+  pitch: 'Every block is a squishy, and you can squeeze them all.',
   promise: 'Free to play. No sign-in. Ads never interrupt a game.',
   shots: [
-    shot('01_superpower', 'A rainbow wave clearing the board', 'Pop rows to power up your buddy'),
-    shot('03_rare', 'A new rare squishy found: Galaxy Uni', 'Find all {rare_collection_size} rare squishies'),
-    shot('04_tower', 'Picking a Toy Tower to climb: Wooden, Silver, Gold or Rainbow', 'Climb the Toy Towers, floor by floor'),
-    shot('05_adventure', 'The Adventure map of puzzles', 'Solve {adventure_level_count} Adventure puzzles'),
+    shot('00_squeeze', 'A finger pressing a dumpling squishy on the board', 'Press one, it sinks. Let go, it rises.'),
+    shot('01_superpower', 'Butter using a superpower: Like Butter!', 'Every buddy has a superpower'),
+    shot('02_party', 'The board glowing in the dark as two rows pop', 'Tug the disco ball and the board glows'),
+    shot('03_rare', 'A new rare squishy found: Galaxy Dumpling', 'Find all {rare_collection_size} rare squishies'),
+    shot('05_adventure', 'An Adventure level with a whale made of jelly squishies', 'Play {levels_in_all} Adventure levels'),
     shot('07_playground', 'The Squishy Playground', 'Or just squeeze them in the Playground'),
-    shot('06_scenes', 'Cozy places to play', 'Pick a cozy place to play'),
   ],
   parts: [
     {
-      title: 'Fill a row and the squishies pop',
-      text: 'Drag a piece into the gap to finish a row or column. See those frogs cuddled together? Pop one and the whole group goes with it!',
+      title: 'Squeeze them, then pop them',
+      text: 'Press any block and it sinks under your thumb, then slowly rises back. Fit your pieces into a full row and the whole line squashes flat and pops. See those gumdrops cuddled together? Pop one and the whole group goes with it!',
     },
     {
       title: 'Give your buddy a superpower',
-      text: 'Kitty, Bunny, Froggy, Panda and Uni each have their own. Fill the power ring, tap it, and watch your buddy pounce, hop or send a rainbow wave across the board.',
+      text: 'Every buddy has one of their own. Fill the power ring, tap it, and watch Butter slice off a whole corner, Dumpling rise until everyone around him pops, or Uni send a rainbow wave across the board.',
     },
     {
       title: 'Play together',
@@ -503,7 +503,7 @@ const bopWords = {
   grownUps: [
     {
       term: 'Ads',
-      text: 'Never in the middle of play. A short ad break can show when a game starts or is picked back up, and watching a video for a bonus is always a choice.',
+      text: 'Never in the middle of play. A short ad break can show after a game or a level ends, and watching a video for a bonus is always a choice.',
     },
     {
       term: 'Purchases',
@@ -527,7 +527,7 @@ export const squishyBop = {
   icon: { src: img('games/squishy-bop/icon.webp'), alt: '' },
   feature: {
     src: img('games/squishy-bop/feature.webp'),
-    alt: 'Squishy Bop! title art with plush block friends',
+    alt: 'Squishy Bop! title art with Dumpling, Gumdrop, Jelly and Butter',
   },
   ...fill('Game "squishy-bop"', bopWords, bop.facts),
 };
