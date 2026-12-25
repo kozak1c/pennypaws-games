@@ -116,7 +116,7 @@
         },
         {
           "kind": "consumable",
-          "price_usd": "2.99"
+          "price_usd": "5.99"
         },
         {
           "kind": "consumable",
@@ -151,13 +151,13 @@
         "spots_per_room": 9,
         "steps_per_chain": 10,
         "story_chapters": 6,
-        "story_scenes": 64
+        "story_scenes": 65
       }
     },
     {
       "id": "squishy-bop",
       "name": "Squishy Bop!",
-      "tagline": "Drag squishy plush blocks, fill a row and watch them pop.",
+      "tagline": "Squeeze the blocks, pop the rows and collect 60 rare squishies.",
       "status": "live",
       "page": "/squishy-bop/",
       "privacy": "/squishy-bop/privacy/",
@@ -2367,6 +2367,123 @@
           "alt": "Three finished paper squishies, colored, cut out and stuffed"
         }
       ]
+    },
+    {
+      "id": "squishy-coloring-2",
+      "name": "The Big Squishy Coloring Book",
+      "title": "50 Printable Squishy Coloring Pages with Colored Examples",
+      "hook": "So much squish! Boop the butter! High-five the paw! Hug the capybara! Grab your crayons, it's about to get squishy!",
+      "description": "So much squish! Boop the butter! High-five the paw! Hug the capybara! Grab your crayons, it's about to get squishy!\n\nPrint all 50 squishy coloring pages, or print the capybara 50 times. We get it. Then make 5 paper squishies you can squish for real!\n\nWHAT'S INSIDE\n• 50 squishy coloring pages, from big and easy to super detailed\n• 5 paper squishies to color, cut, stuff and squish: toast, capybara, boba, taba paw and donut\n• A fully colored example of every page. No peeking! (Okay, you can peek.)\n• A board game page. Color it first, then play it!\n\nWHAT YOU RECEIVE\n• Big_Squishy_50_Letter.pdf: all 55 pages for US Letter paper\n• Big_Squishy_50_A4.pdf: the same 55 pages for A4 paper\n• Big_Squishy_50_Colored_Examples.pdf: every page fully colored, for ideas\n• Big_Squishy_50_PNGs.zip: 55 single PNG pages, one per design\n• START_HERE.pdf: how to print and how to make a paper squishy\n\nWHAT YOU NEED\n• A PDF reader and a printer. Print at Actual Size / 100%, one-sided.\n• Crayons, colored pencils or markers. Put scrap paper under marker pages.\n• For paper squishies: scissors, clear tape and stuffing (tissue, plastic bags or poly-fill).\n\nPLEASE NOTE\n• Digital download only. No physical book, toys or squishies are shipped.\n• The coloring pages are black and white; the colored examples come as their own PDF.\n• The finished paper squishies in the photo are an example of what you can make.\n• Already have our 25-page Squishy Coloring Book? Every page in this one is new.\n• Looking for more? Squishy Christmas Coloring Pages and the Paper Squishy Workshop (20 squishies to cut, stuff and squish) are in the shop too.\n\nART AND USE\nIllustrations were generated with AI from Penny Paws Printables prompts based on real squishy toys, then checked page by page and prepared as coloring pages. These are generic squishy designs, not affiliated with any toy brand.\nFor personal coloring use: print as many copies as your family needs. Please do not redistribute or resell the files.\n\nNeed help with a download or print? Message Penny Paws Printables through your Etsy purchase receipt with the file name and page number.",
+      "collection": "Kids & Coloring",
+      "price": "5.50",
+      "currency": "USD",
+      "etsy_url": "https://pennypawsprintables.etsy.com/listing/4646784288",
+      "images": [
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/c6e2e51c8a94-01_listing.jpg",
+          "sha256": "c6e2e51c8a94fc9768e98a5433f2554f99f5d4f7141bf5c9508e42bc7e9c1f40",
+          "bytes": 1428955,
+          "alt": "The Big Squishy Coloring Book cover with a glossy pink glitter dumpling, an ice cube, butter, a taba paw and a green gumdrop, beside the Food Truck Friday page in black and white and fully colored. 50 printable pages, colored examples included, digital download."
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/b5d19b22a700-02_listing.jpg",
+          "sha256": "b5d19b22a700c1633dc58cca3aea32e424d1e13f620fc6bf611a053a36140609",
+          "bytes": 955773,
+          "alt": "The Squishy Apartment coloring page in black and white beside its fully colored example, with a capybara in the bathtub, butter in the fridge and a gumdrop in the wardrobe"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/490c13509753-03_listing.jpg",
+          "sha256": "490c13509753c96d23108c6cc5274a67a779495aacd20a44d2fb1116d8da8ebb",
+          "bytes": 848605,
+          "alt": "Three printable coloring pages at three levels: butter on a stack of pancakes, squishies on a double-decker bus and a busy squishy factory"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/6aeb3af52559-04_listing.jpg",
+          "sha256": "6aeb3af52559335a2b038ac9a7e2740e5859eda325eaf0c85661d07232cdff17",
+          "bytes": 854135,
+          "alt": "Three fully colored pages: a frog diving into a popcorn pool, a chick landing an ice cream cone rocket on a moon made of cheese, and a pirate cat with a treasure chest full of butter"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/58e13c0c0ed1-05_listing.jpg",
+          "sha256": "58e13c0c0ed1263b3bd08205fa011b20c252ff4ee59d82e7e4548ab590a678aa",
+          "bytes": 794401,
+          "alt": "Three fully colored capybara pages: with three oranges on its head, in a hot spring and watching friends pull up a giant carrot"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/262429b27465-06_listing.jpg",
+          "sha256": "262429b27465d2e57120807a104cddabad0374883d294baacf534fd995c7ba6a",
+          "bytes": 798928,
+          "alt": "The paper capybara page to color and cut beside five finished, stuffed paper squishies: buttered toast, capybara, boba cup, taba paw and donut"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/81bdfeb58943-07_listing.jpg",
+          "sha256": "81bdfeb58943ed622557b6d894f6ec68dc505fd64f5181e09f46828a40003ad3",
+          "bytes": 925563,
+          "alt": "Three coloring pages: Eat, Sleep, Squish, Repeat in bubble letters, a squishy mandala and a board game to color and play"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/f96449f4b060-08_listing.jpg",
+          "sha256": "f96449f4b0607c99eb7149c5de19eabb0fe43a7a1e20d284475f30ca9f0cd9a6",
+          "bytes": 1640255,
+          "alt": "All 55 pages fully colored, as a numbered grid"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/145b73140dd1-09_listing.jpg",
+          "sha256": "145b73140dd1fcf7f5280d2c7a8be0ccae76aa594edff7dfd691356ee9479222",
+          "bytes": 1456932,
+          "alt": "All 50 black-and-white coloring pages and 5 paper squishies, as a numbered grid"
+        },
+        {
+          "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/ff6585966743-10_listing.jpg",
+          "sha256": "ff6585966743f5f92a39392f0f1e0437035f3d6e58bd063cbcac6fb936c17b93",
+          "bytes": 567342,
+          "alt": "What you get: a US Letter PDF, an A4 PDF, a colored examples PDF and 55 single PNG pages. Digital download, no physical item is shipped"
+        }
+      ],
+      "features": [
+        "50 different coloring pages, plus a colored example of every page",
+        "22 easy pages with thick lines, 20 funny scenes and 8 packed, detailed pages",
+        "Five paper squishies to make, each with a front and a back - buttered toast, capybara, boba, taba paw and donut",
+        "A board game page to color and then play",
+        "Dumplings, butter, ice cubes, gumdrops, taba paws, boba and a very relaxed capybara",
+        "One US Letter PDF and one A4 PDF with the same 55 pages",
+        "55 single PNG pages and a printing guide"
+      ],
+      "formats": [
+        "pdf",
+        "png"
+      ],
+      "faq": [
+        {
+          "q": "How many pages are included?",
+          "a": "50 coloring pages and 5 paper squishies, 55 different designs in all. The Letter and A4 PDFs contain the same 55 pages."
+        },
+        {
+          "q": "Is this the same as the 25-page Squishy Coloring Book?",
+          "a": "No. Every page in this book is new, so the two go well together."
+        },
+        {
+          "q": "What files do I get?",
+          "a": "A US Letter PDF, an A4 PDF, a PDF of every page fully colored, a ZIP of 55 single PNG pages and a START_HERE.pdf guide."
+        },
+        {
+          "q": "Are the pages in color?",
+          "a": "The pages you print to color are black and white. A separate PDF shows every page fully colored, for ideas."
+        },
+        {
+          "q": "What do I need for the paper squishies?",
+          "a": "Scissors, clear tape and stuffing such as tissue, plastic bags or poly-fill."
+        }
+      ],
+      "related": [
+        "squishy-coloring",
+        "paper-squishy",
+        "squishy-christmas",
+        "squishy-valentine",
+        "glitter-dumpling-coloring"
+      ],
+      "book": null,
+      "site_pages": []
     },
     {
       "id": "squishy-valentine",
