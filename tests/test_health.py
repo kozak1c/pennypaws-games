@@ -11,6 +11,7 @@ import unittest
 from contextlib import redirect_stdout
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "ops"))
@@ -203,6 +204,36 @@ class BrokenTest(unittest.TestCase):
         s = Site()
         s.routes["/"] = (200, {}, page("Penny Paws Games", '<a href="/gone/">Gone</a>'))
         self.assertEqual(failed(s.run()), ["the site's own links answer"])
+
+    def spreading(self, path: str, seconds: float) -> tuple[Site, health.Health, list[float]]:
+        """A deploy whose page `path` answers 404 for its first `seconds`; the clock only moves by sleeping."""
+        s, clock, slept = Site(), [1000.0], []
+        s.routes["/"] = (200, {}, page("Penny Paws Games", f'<a href="{path}">New</a>'))
+        ready = s.routes.pop(path, (200, {}, page("New")))
+
+        def sleep(n: float) -> None:
+            slept.append(n)
+            clock[0] += n
+            if clock[0] - 1000 >= seconds:
+                s.routes[path] = ready
+
+        with mock.patch.object(health.time, "sleep", sleep), \
+                mock.patch.object(health.time, "monotonic", lambda: clock[0]):
+            return s, health.Health(s.base, s, SPEC).run(wait=300), slept
+
+    def test_a_new_page_that_is_still_spreading_is_waited_for(self):
+        _, h, slept = self.spreading("/printables/new/", 12)
+        self.assertEqual(failed(h), [])
+        self.assertEqual(sum(slept), 15)
+
+    def test_a_listed_page_that_is_still_spreading_is_waited_for(self):
+        _, h, _ = self.spreading("/plush-hour/privacy/", 12)
+        self.assertEqual(failed(h), [])
+
+    def test_a_page_that_never_comes_still_fails(self):
+        _, h, slept = self.spreading("/printables/gone/", 1e9)
+        self.assertEqual(failed(h), ["the site's own links answer"])
+        self.assertEqual(sum(slept), health.SPREAD)
 
     def test_staging_without_noindex(self):
         s = Site(indexable=True)
