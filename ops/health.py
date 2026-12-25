@@ -52,6 +52,7 @@ NEVER_BREAK = Path(__file__).resolve().parent / "never-break.toml"
 USER_AGENT = "pennypaws-health/1 (+https://github.com/kozak1c/pennypaws-games)"
 MISSING_PATH = "/this-page-does-not-exist-health-check"
 MAX_PAGES = 40  # pages followed from the listed ones when looking for scripts
+SPREAD = 60  # seconds a page may still answer 404 after a deploy, for the whole run together
 
 
 @dataclass
@@ -161,6 +162,7 @@ class Health:
     cert_days: float = 14
     checks: list[Check] = field(default_factory=list)
     certificate: dict | None = None  # {"expires", "days_left"} once measured
+    spread_until: float = 0  # until then (time.monotonic) a 404 on a page is asked again
 
     def __post_init__(self) -> None:
         self.base = self.base.rstrip("/")
@@ -184,6 +186,15 @@ class Health:
                 break
             url, follow = nxt, follow - 1
             r = self.http(url)
+        return r
+
+    def get_page(self, path: str) -> Resp:
+        """GET a page that should exist. A page new in this deploy can answer 404 for some seconds after
+        the home page (which the last deploy already had) answers 200, so ask again until it is spread."""
+        r = self.get(path)
+        while r.status == 404 and time.monotonic() < self.spread_until:
+            time.sleep(5)
+            r = self.get(path)
         return r
 
     @property
@@ -226,7 +237,7 @@ class Health:
         """Check the listed pages; return every HTML page found, by path, for the later checks."""
         found: dict[str, _Page] = {}
         for p in self.spec.get("page", []):
-            r = self.get(p["path"])
+            r = self.get_page(p["path"])
             problems = []
             title = None
             if r.status != 200:
@@ -266,7 +277,7 @@ class Health:
             path = queue.pop(0)
             page = found.get(path)
             if page is None:
-                r = self.get(path)
+                r = self.get_page(path)
                 if r.status != 200:
                     unreadable.append(f"{path}: HTTP {r.status}")
                     continue
@@ -360,6 +371,7 @@ class Health:
     def run(self, wait: float = 60) -> Health:
         if not self.wait_ready(wait):
             return self
+        self.spread_until = time.monotonic() + min(wait, SPREAD)
         self.exact()
         found = self.pages()
         self.scripts(found)
@@ -394,7 +406,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--expect", choices=["production", "staging", "auto"], default="auto",
                     help="indexing rule: production must be indexable, staging must be noindex; "
                          "auto decides from the host name (default)")
-    ap.add_argument("--wait", type=float, default=60, help="seconds to wait for the home page")
+    ap.add_argument("--wait", type=float, default=60, help="seconds to wait for the home page; pages that answer 404 then get up to "
+                         f"{SPREAD} of them to appear")
     ap.add_argument("--never-break", default=str(NEVER_BREAK), help="the never-break list to read")
     ap.add_argument("--markdown", help="write a Markdown table here")
     ap.add_argument("--json", dest="json_out", help="write the results as JSON here")
