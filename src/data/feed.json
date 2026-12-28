@@ -2482,7 +2482,7 @@
         "squishy-valentine",
         "glitter-dumpling-coloring"
       ],
-      "book": null,
+      "book": "squishy-coloring-2",
       "site_pages": []
     },
     {
@@ -2724,6 +2724,27 @@
           "alt": "Three finished paper squishies, colored, cut out and stuffed"
         }
       ]
+    },
+    {
+      "id": "squishy-coloring-2",
+      "title": "The BIG Squishy Coloring Book",
+      "subtitle": "50 Kawaii Pages to Color + 5 Paper Squishies to Cut, Stuff and Squish",
+      "asin": "B0HXTZN9JV",
+      "isbn": "979-8-9826122-1-2",
+      "price": "11.99",
+      "currency": "USD",
+      "amazon_url": "https://www.amazon.com/dp/B0HXTZN9JV",
+      "pages": 112,
+      "trim": "8.5 x 11 in",
+      "live_date": "2026-12-23",
+      "printable": "squishy-coloring-2",
+      "cover": {
+        "url": "https://media.pennypawsgames.com/p/squishy-coloring-2/b40d97fd7a27-cover_front.jpg",
+        "sha256": "b40d97fd7a2796e441b55d3f99a487a18a21b5160b9669500ec05aa2e53793e8",
+        "bytes": 984193,
+        "alt": "The BIG Squishy Coloring Book, paperback cover"
+      },
+      "site_pages": []
     },
     {
       "id": "squishy-find",
